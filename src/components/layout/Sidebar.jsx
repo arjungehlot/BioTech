@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react';
 import { NavLink, useLocation } from 'react-router-dom';
 import { AnimatePresence, motion } from 'framer-motion';
 import { ChevronDown, Sprout } from 'lucide-react';
-import { NAV } from '../../config/navigation';
+import { NAV, SIDEBAR } from '../../config/navigation';
 import { usePerm } from '../../context/hooks';
 import { cn } from '../../lib/format';
 
@@ -11,7 +11,9 @@ export default function Sidebar({ collapsed, setCollapsed, mobileOpen, setMobile
   const activeSection = NAV.find((s) => s.children.some((c) => (c.path === '/' ? loc.pathname === '/' : loc.pathname === c.path || loc.pathname.startsWith(c.path + '/'))))?.key;
   const [open, setOpen] = useState({ [activeSection || 'overview']: true });
   useEffect(() => { if (activeSection) setOpen({ [activeSection]: true }); setMobileOpen(false); }, [loc.pathname]); // eslint-disable-line
-  const sections = NAV.filter((s) => can(s.key, 'view'));
+  const [more, setMore] = useState({});
+  const LIMIT = 4;
+  const sections = NAV.filter((s) => SIDEBAR[s.key] && can(s.key, 'view')).map((s) => ({ ...s, children: s.children.filter((c) => SIDEBAR[s.key].includes(c.path)) })).filter((s) => s.children.length);
   const content = (
     <>
       <div className="h-14 flex items-center gap-2.5 px-3.5 border-b border-slate-100 shrink-0">
@@ -31,9 +33,9 @@ export default function Sidebar({ collapsed, setCollapsed, mobileOpen, setMobile
               <AnimatePresence initial={false}>
                 {isOpen && (
                   <motion.ul initial={{ height: 0, opacity: 0 }} animate={{ height: 'auto', opacity: 1 }} exit={{ height: 0, opacity: 0 }} transition={{ duration: 0.18 }} className="overflow-hidden ml-[18px] pl-2.5 border-l border-slate-200 my-0.5">
-                    {s.children.map((c) => (
+                    {(() => { const isAct = (c) => (c.path === '/' ? loc.pathname === '/' : loc.pathname === c.path || loc.pathname.startsWith(c.path + '/')); const all = more[s.key] || s.children.length <= LIMIT + 1; const list = all ? s.children : s.children.filter((c, i) => i < LIMIT || isAct(c)); const hidden = s.children.length - list.length; return <>{list.map((c) => (
                       <li key={c.path}><NavLink to={c.path} end={c.path === '/' || c.path === '/batches'} className={({ isActive: a }) => cn('block rounded-md px-2 py-[5px] text-[12px] truncate transition-colors', a ? 'bg-primary-600 text-white font-medium' : 'text-slate-600 hover:bg-slate-100 hover:text-slate-900')}>{c.label}</NavLink></li>
-                    ))}
+                    ))}{(hidden > 0 || (more[s.key] && s.children.length > LIMIT + 1)) && <li><button onClick={() => setMore((m) => ({ ...m, [s.key]: !m[s.key] }))} className="w-full text-left rounded-md px-2 py-[4px] text-[11.5px] font-medium text-primary-600 hover:bg-primary-50">{more[s.key] ? 'Show less' : `+ ${hidden} more`}</button></li>}</>; })()}
                   </motion.ul>
                 )}
               </AnimatePresence>

@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { lineAmount } from '../../lib/po';
 import { ChevronDown, Clock, ChevronRight } from 'lucide-react';
 import { dataService as ds } from '../../services/dataService';
 import { displayValue } from '../../lib/crud';
@@ -19,6 +20,10 @@ const SecHead = ({ children, count, right }) => <h3 className="flex items-center
 const initials = (t) => String(t || '?').replace(/^(dr|mr|mrs|ms)\.?\s+/i, '').split(/\s+/).slice(0, 2).map((w) => w[0]).join('').toUpperCase();
 
 export default function EntityDetail({ cfg, row }) {
+  if (cfg.detailComponent) { const C = cfg.detailComponent; return <C cfg={cfg} row={row} />; }
+  return <GenericDetail cfg={cfg} row={row} />;
+}
+function GenericDetail({ cfg, row }) {
   useDb();
   const [showLog, setShowLog] = useState(false);
   const fields = cfg.fields.filter((f) => !f.hideInDetail);
@@ -47,6 +52,12 @@ export default function EntityDetail({ cfg, row }) {
           <dl className={grid}>{fs.map((f) => <div key={f.name} className={`min-w-0 ${f.full || f.type === 'textarea' ? 'col-span-2 sm:col-span-3' : ''}`}><dt className="text-[10.5px] text-slate-400 leading-tight">{f.label}</dt><dd className="text-[12.5px] font-medium text-slate-800 mt-0.5 break-words"><Val f={f} v={row[f.name]} /></dd></div>)}</dl>
         </section>
       ))}
+      {cfg.lineItems && (() => { const its = cfg.lineItems.fromLegacy(row); const mt = (id) => ds.get('rawMaterials', id) || {}; return (
+        <section className="rounded-xl border border-slate-200 bg-white p-3">
+          <SecHead count={its.length}>{cfg.lineItems.title || 'Items'}</SecHead>
+          <div className="border border-slate-200 rounded-lg overflow-auto"><table className="w-full text-[11.5px]"><thead><tr>{['Material', 'Qty', 'Rate', 'Disc.', 'Tax %', 'Amount'].map((h, i) => <th key={h} className={`px-2 py-1 bg-slate-50 text-[10px] uppercase text-slate-500 font-semibold ${i ? 'text-right' : 'text-left'}`}>{h}</th>)}</tr></thead>
+            <tbody>{its.map((i, k) => <tr key={k} className="border-t border-slate-100"><td className="px-2 py-1 font-medium text-slate-800">{mt(i.materialId).name || i.materialId}</td><td className="px-2 py-1 text-right tabular-nums">{i.qty} {mt(i.materialId).unit}</td><td className="px-2 py-1 text-right tabular-nums">{inr(i.rate)}</td><td className="px-2 py-1 text-right tabular-nums">{i.discount ? inr(i.discount) : '–'}</td><td className="px-2 py-1 text-right tabular-nums">{i.taxPct}%</td><td className="px-2 py-1 text-right font-semibold tabular-nums">{inr(lineAmount(i))}</td></tr>)}</tbody></table></div>
+        </section>); })()}
       {cfg.derived && cfg.derived.length > 0 && (<section className="rounded-xl border border-primary-100 bg-primary-50/40 p-3"><SecHead>Calculated</SecHead><dl className={grid}>{cfg.derived.map((c) => <div key={c.key}><dt className="text-[10.5px] text-slate-500 leading-tight">{c.label}</dt><dd className="text-[12.5px] font-semibold text-navy-800 mt-0.5">{fmtCell(c, row)}</dd></div>)}</dl></section>)}
       {(cfg.related || []).map((rel) => {
         const items = ds.list(rel.collection).filter((x) => rel.match(row, x)).slice(0, 25);

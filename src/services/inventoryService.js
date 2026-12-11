@@ -1,3 +1,4 @@
+import { poItems } from '../lib/po';
 import { dataService as ds } from './dataService';
 import { batchService } from './batchService';
 import { fail } from './validationService';
@@ -44,11 +45,14 @@ export const inventoryService = {
     const g = ds.get('goodsReceipts', grnId); if (!g) fail('GRN not found'); if (g.status === 'Completed') fail('GRN already completed');
     const po = ds.get('purchaseOrders', g.poId); if (!po) fail('Linked purchase order not found');
     if (po.approvalStatus !== 'Approved') fail('Purchase order is not approved');
-    const already = ds.list('goodsReceipts').filter((x) => x.poId === po.id && x.status === 'Completed').reduce((s, x) => s + x.receivedQty, 0);
-    if (already + g.receivedQty > po.qty * 1.05 + 0.0001) fail(`Receipt exceeds ordered quantity (ordered ${po.qty}, already received ${already})`);
-    this.postMovement({ date: g.date, itemType: 'Material', itemId: po.materialId, type: 'Inward', qty: g.receivedQty, toLocationId: g.locationId, fromLocationId: '', reference: g.id, remarks: 'GRN receipt', lotNo: g.lotNo, expiryDate: g.expiryDate });
-    ds.update('goodsReceipts', g.id, { status: 'Completed' });
-    const total = already + g.receivedQty; ds.update('purchaseOrders', po.id, { receiptStatus: total >= po.qty ? 'Received' : 'Partially Received' }, { silent: true });
+    const matId = g.materialId || po.materialId; const item = poItems(po).find((i) => i.materialId === matId); if (!item) fail('This material is not on the purchase order');
+    const recvd = (id) => ds.list('goodsReceipts').filter((x) => x.poId === po.id && x.status === 'Completed' && (x.materialId || po.materialId) === id).reduce((s, x) => s + x.receivedQty, 0);
+    const already = recvd(matId);
+    if (already + g.receivedQty > item.qty * 1.05 + 0.0001) fail(`Receipt exceeds ordered quantity (ordered ${item.qty}, already received ${already})`);
+    this.postMovement({ date: g.date, itemType: 'Material', itemId: matId, type: 'Inward', qty: g.receivedQty, toLocationId: g.locationId, fromLocationId: '', reference: g.id, remarks: 'GRN receipt', lotNo: g.lotNo, expiryDate: g.expiryDate });
+    ds.update('goodsReceipts', g.id, { status: 'Completed', materialId: matId });
+    const items = poItems(po); const all = items.every((i) => recvd(i.materialId) >= i.qty - 0.0001);
+    ds.update('purchaseOrders', po.id, { receiptStatus: all ? 'Received' : 'Partially Received' }, { silent: true });
   },
   // ---- plantlet stock views ----
   plantletStock() {

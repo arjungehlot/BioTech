@@ -9,14 +9,14 @@ const TINTS = {
 export default function KpiCard({ icon: Icon, label, value, change, sub, tint = 'green', to, index = 0 }) {
   const [bg, ic] = TINTS[tint];
   const body = (
-    <motion.div initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: index * 0.03 }} whileHover={{ y: -3 }} className={`group card bg-gradient-to-br ${bg} p-3 h-full cursor-pointer hover:shadow-lift transition-shadow`}>
-      <div className="flex items-start justify-between">
-        <div className="min-w-0"><p className="text-[11.5px] font-medium text-slate-500 truncate">{label}</p><p className="text-[22px] leading-7 font-bold text-navy-800 mt-1 tracking-tight">{value}</p></div>
-        <motion.div whileHover={{ rotate: -8, scale: 1.1 }} className={`w-9 h-9 rounded-full ${ic} text-white flex items-center justify-center shadow-md ring-4 ring-white/70 shrink-0`}><Icon size={17} strokeWidth={2.2} /></motion.div>
+    <motion.div initial={{ opacity: 0, y: 6 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: index * 0.02 }} className={`group card bg-gradient-to-br ${bg} px-2.5 py-2 h-full cursor-pointer hover:shadow-lift hover:border-primary-200 transition`}>
+      <div className="flex items-center gap-2">
+        <div className={`w-7 h-7 rounded-lg ${ic} text-white flex items-center justify-center shadow-sm shrink-0`}><Icon size={14} strokeWidth={2.2} /></div>
+        <p className="text-[11px] font-medium text-slate-500 leading-tight line-clamp-2">{label}</p>
       </div>
-      <div className="flex items-center gap-1.5 mt-2 text-[11px] min-h-[16px]">
-        {change != null && <span className={`inline-flex items-center font-semibold ${change >= 0 ? 'text-emerald-600' : 'text-red-500'}`}>{change >= 0 ? <ArrowUpRight size={12} /> : <ArrowDownRight size={12} />}{Math.abs(change)}%</span>}
-        {change != null && <span className="text-slate-400">vs prev.</span>}
+      <p className="text-[19px] leading-6 font-bold text-navy-800 mt-1 tracking-tight">{value}</p>
+      <div className="flex items-center gap-1 text-[10.5px] min-h-[14px] whitespace-nowrap overflow-hidden">
+        {change != null && <span className={`inline-flex items-center font-semibold shrink-0 ${change >= 0 ? 'text-emerald-600' : 'text-red-500'}`}>{change >= 0 ? <ArrowUpRight size={11} /> : <ArrowDownRight size={11} />}{Math.abs(change)}%</span>}
         {sub && <span className="text-slate-500 truncate">{sub}</span>}
       </div>
     </motion.div>

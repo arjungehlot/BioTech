@@ -26,6 +26,26 @@ export const NAV = [
   { key: 'reports', label: 'Reports & Analytics', icon: BarChart3, children: REPORTS.filter((r) => !r.hidden).map((r, i) => ({ label: `${i + 1}. ${r.title}`, path: `/reports/${r.id}`, report: r.id })) },
   { key: 'settings', label: 'User Management & Settings', icon: Settings, children: [E('User Management', '/settings/users', 'users'), P('Role & Permission Management', '/settings/roles', 'Roles'), E('Department Permissions', '/settings/department-access', 'departments', { group: 'settings', title: 'Department Permissions', description: 'Assign the default role granted to each department’s staff.' }), E('Approval Configuration', '/settings/approvals', 'approvalRules'), P('Company Settings', '/settings/company', 'CompanySettings'), P('Notification Settings', '/settings/notifications', 'NotificationSettings'), P('Numbering Configuration', '/settings/numbering', 'NumberingSettings'), P('Data Backup & Restore', '/settings/backup', 'Backup'), P('Application Preferences', '/settings/preferences', 'Preferences')] },
 ];
+// DEMO SIDEBAR: sections and pages shown in the sidebar (in order).
+// Un-comment a section or a page line to bring it back. Hidden pages still work via URL,
+// dashboard links and global search.
+export const SIDEBAR = {
+  overview: ['/', '/notifications' /* , '/activity' */],
+  master: ['/master/employees', '/master/suppliers', '/master/customers', '/master/products', '/master/materials'],
+  procurement: ['/procurement/purchase-orders', '/procurement/grn' /* , '/procurement/requisitions' */],
+  inventory: ['/inventory/register', '/inventory/inward', '/inventory/outward', '/inventory/batch-stock'],
+  mother: ['/mother/register', '/mother/inspections' /* , '/mother/approval' */],
+  lab: ['/lab/explants', '/lab/initiation', '/lab/multiplication', '/lab/rooting'],
+  hardening: ['/hardening/primary', '/hardening/secondary', '/hardening/activity'],
+  qc: ['/qc/inspections', '/qc/pending', '/qc/approvals'],
+  batch: ['/batches', '/batches/trace', '/batches/reconciliation'],
+  sales: ['/sales/orders', '/sales/pending', '/sales/quotations'],
+  dispatch: ['/dispatch/allocations', '/dispatch/packing', '/dispatch/dispatches'],
+  crm: ['/crm/registration', '/crm/profiles', '/crm/tickets'],
+  finance: ['/finance/summary', '/finance/invoices', '/finance/receipts'],
+  // hr: [], compliance: [], reports: [], settings: [],
+};
+export const SIDEBAR_KEYS = Object.keys(SIDEBAR);
 export const FLAT = NAV.flatMap((s) => s.children.map((c) => ({ ...c, section: s.label, sectionKey: s.key })));
 export const QUICK_CREATE = [['New Customer Order', '/sales/orders'], ['New Production Batch', '/batches'], ['New Purchase Order', '/procurement/purchase-orders'], ['New Farmer / Customer', '/master/customers'], ['New QC Inspection', '/qc/inspections'], ['Stock Inward', '/inventory/inward'], ['New Support Ticket', '/crm/tickets'], ['New Expense', '/finance/expenses']];
 export const SEARCH_INDEX = [

@@ -38,7 +38,7 @@ export function cleanValues(cfg, values) {
   return out;
 }
 export function saveEntity(cfg, mode, existing, values) {
-  let rec = { ...(mode === 'edit' ? existing : {}), ...cleanValues(cfg, values) };
+  let rec = { ...(mode === 'edit' ? existing : {}), ...cleanValues(cfg, values), ...(cfg.lineItems ? { [cfg.lineItems.key]: values[cfg.lineItems.key] || [] } : {}) };
   if (cfg.compute) rec = { ...rec, ...cfg.compute(rec, mode === 'edit' ? existing : undefined) };
   if (cfg.validate) cfg.validate(rec, mode === 'edit' ? existing : undefined);
   const saved = mode === 'add' ? ds.create(cfg.collection, rec) : ds.update(cfg.collection, existing.id, rec);

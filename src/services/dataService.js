@@ -35,6 +35,12 @@ function init() {
     const stored = storage.get(name);
     db[name] = stored !== undefined && validShape(name, stored, Array.isArray(seed) ? seed : []) ? stored : clone(seed);
     if (stored !== undefined && db[name] !== stored) storage.set(name, db[name]);
+    // Records created before creation-stamping existed: mark non-seed records as new (once).
+    if (Array.isArray(db[name]) && Array.isArray(seed) && name !== 'auditLogs' && db[name] !== undefined) {
+      const ids = new Set(seed.map((r) => r && r.id)); const now = new Date().toISOString(); let changed = false;
+      db[name] = db[name].map((r) => { if (r && typeof r === 'object' && r.id && !r._createdAt && !ids.has(r.id)) { changed = true; return { ...r, _createdAt: now }; } return r; });
+      if (changed) storage.set(name, db[name]);
+    }
   });
 }
 init();
@@ -58,6 +64,7 @@ export const dataService = {
   create(name, rec, { silent = false, summary } = {}) {
     if (!Array.isArray(db[name])) db[name] = [];
     const record = { ...rec }; if (!record.id) record.id = dataService.nextId(name);
+    if (name !== 'auditLogs' && !record._createdAt) record._createdAt = new Date().toISOString();
     if (db[name].some((r) => r.id === record.id)) throw new Error(`Duplicate ID ${record.id}`);
     db[name] = [...db[name], record]; persist(name);
     if (!silent) dataService.audit('Created', name, record.id, summary);

@@ -1,3 +1,4 @@
+import { poSummary } from '../lib/po';
 import { dataService as ds } from '../services/dataService';
 import { batchService } from '../services/batchService';
 import { inventoryService } from '../services/inventoryService';
@@ -49,7 +50,7 @@ R('stockMovement', 'Stock Movement Report', { description: 'All stock movements 
   rows: () => inventoryService.ledger().map((m) => ({ ...m, item: m.itemType === 'Material' ? mat(m.itemId).name : m.itemId, status: m.type })).reverse() });
 R('purchase', 'Purchase Report', { description: 'Purchase orders by supplier.', dateField: 'date', statusField: 'approvalStatus', chart: { x: 'supplier', ys: ['total'] },
   columns: [C('id', 'PO', 'mono'), C('date', 'Date', 'date'), C('supplier', 'Supplier'), C('material', 'Material'), C('qty', 'Qty', 'number', { decimals: 2 }), C('total', 'Total', 'money'), C('approvalStatus', 'Approval', 'status'), C('receiptStatus', 'Receipt', 'status')],
-  rows: () => ds.list('purchaseOrders').map((p) => ({ ...p, status: p.approvalStatus, supplier: sup(p.supplierId), material: mat(p.materialId).name })), totals: (rows) => ({ total: inr(sum(rows, 'total')) }) });
+  rows: () => ds.list('purchaseOrders').map((p) => ({ ...p, status: p.approvalStatus, supplier: sup(p.supplierId), material: poSummary(p) })), totals: (rows) => ({ total: inr(sum(rows, 'total')) }) });
 R('sales', 'Sales Report', { description: 'Sales orders with value and status.', dateField: 'date', statusField: 'status', chart: { x: 'id', ys: ['total'] },
   columns: [C('id', 'Order', 'mono'), C('date', 'Date', 'date'), C('customer', 'Customer'), C('village', 'Village'), C('qty', 'Qty', 'number'), C('total', 'Total', 'money'), C('advance', 'Advance', 'money'), C('balance', 'Balance', 'money'), C('status', 'Status', 'status')],
   rows: () => ds.list('salesOrders').map((o) => ({ ...o, customer: cus(o.customerId), village: (ds.get('customers', o.customerId) || {}).village, balance: orderService.balance(o.id) })), totals: (rows) => ({ qty: num(sum(rows, 'qty')), total: inr(sum(rows, 'total')), balance: inr(sum(rows, 'balance')) }) });

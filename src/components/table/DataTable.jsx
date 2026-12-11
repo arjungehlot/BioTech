@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { flexRender, getCoreRowModel, getFilteredRowModel, getPaginationRowModel, getSortedRowModel, useReactTable } from '@tanstack/react-table';
 import { AnimatePresence, motion } from 'framer-motion';
 import { ArrowDown, ArrowUp, ArrowUpDown, ChevronDown, ChevronLeft, ChevronRight, ChevronsLeft, ChevronsRight, Columns3, Download, Filter, Inbox, Search, SearchX, Trash2, X } from 'lucide-react';
@@ -16,10 +16,12 @@ function renderValue(c, row) {
     case 'percent': return pct(v);
     case 'date': return fmtDate(v);
     case 'status': return v ? <Badge>{v}</Badge> : '–';
-    case 'mono': return <span className="font-mono text-[12px] text-navy-700">{v || '–'}</span>;
+    case 'mono': return <span className="inline-flex items-center gap-1.5"><span className="font-mono text-[12px] text-navy-700">{v || '–'}</span>{c.key === 'id' && isNewRow(row) && <span className="px-1.5 py-px rounded text-[9.5px] font-bold uppercase tracking-wide bg-sky-100 text-sky-700 border border-sky-200">New</span>}</span>;
     default: { const s = v == null || v === '' ? '–' : String(v); return <span className="block max-w-[260px] truncate" title={s}>{s}</span>; }
   }
 }
+const NEW_MS = 24 * 3600 * 1000;
+export const isNewRow = (r) => !!(r && r._createdAt && Date.now() - new Date(r._createdAt).getTime() < NEW_MS);
 const isRight = (c) => c.align === 'right' || ['money', 'number', 'percent'].includes(c.type);
 
 export default function DataTable({ columns, data, loading, searchPlaceholder = 'Search…', filters, toolbarRight, exportName, rowActions, actionsWidth = 120, onRowClick, selectable, onBulkDelete, bulkExtra, expand, stickyFirst = true, initialPageSize = 25, emptyText = 'No records yet', emptyAction, footerTotals }) {
@@ -29,6 +31,7 @@ export default function DataTable({ columns, data, loading, searchPlaceholder = 
   const [rowSel, setRowSel] = useState({}); const [expanded, setExpanded] = useState({});
   const [pagination, setPagination] = useState({ pageIndex: 0, pageSize: initialPageSize });
   const [menu, setMenu] = useState(false); const menuRef = useRef(null);
+  const headRef = useRef(null); const [lefts, setLefts] = useState([]);
   useEffect(() => { const h = (e) => { if (menuRef.current && !menuRef.current.contains(e.target)) setMenu(false); }; document.addEventListener('mousedown', h); return () => document.removeEventListener('mousedown', h); }, []);
 
   const cols = useMemo(() => {
@@ -41,8 +44,9 @@ export default function DataTable({ columns, data, loading, searchPlaceholder = 
   }, [columns, selectable, expand, rowActions, expanded, actionsWidth]);
 
   const colFilterState = useMemo(() => Object.entries(colFilters).filter(([, v]) => v).map(([id, value]) => ({ id, value })), [colFilters]);
+  const ordered = useMemo(() => (sorting.length || !data.some(isNewRow) ? data : [...data].sort((a, b) => { const na = isNewRow(a), nb = isNewRow(b); if (na && nb) return b._createdAt.localeCompare(a._createdAt) || String(b.id).localeCompare(String(a.id), undefined, { numeric: true }); return na ? -1 : nb ? 1 : 0; })), [data, sorting]);
   const table = useReactTable({
-    data, columns: cols, getRowId: (r, i) => r.id ?? String(i),
+    data: ordered, columns: cols, getRowId: (r, i) => r.id ?? String(i),
     state: { globalFilter, sorting, columnVisibility: colVis, columnFilters: colFilterState, rowSelection: rowSel, pagination },
     onGlobalFilterChange: setGlobalFilter, onSortingChange: setSorting, onColumnVisibilityChange: setColVis, onRowSelectionChange: setRowSel, onPaginationChange: setPagination,
     enableMultiSort: true, isMultiSortEvent: () => true, autoResetPageIndex: true,
@@ -53,6 +57,13 @@ export default function DataTable({ columns, data, loading, searchPlaceholder = 
 
   const filteredRows = table.getFilteredRowModel().rows; const total = data.length; const fcount = filteredRows.length;
   const pageCount = table.getPageCount(); const pi = pagination.pageIndex;
+  const leafCols = table.getVisibleLeafColumns();
+  const dataCols = leafCols.filter((c) => !c.id.startsWith('_') && c.columnDef.meta?.fixed !== 'act').length;
+  const stickN = (selectable ? 1 : 0) + (expand ? 1 : 0) + Math.min(dataCols >= 5 ? 2 : 1, dataCols);
+  useLayoutEffect(() => {
+    if (!headRef.current) return; let x = 0; const next = [...headRef.current.children].map((el) => { const l = x; x += el.offsetWidth; return l; });
+    setLefts((p) => (p.length === next.length && p.every((v, i) => v === next[i]) ? p : next));
+  });
   const selectedRows = table.getSelectedRowModel().rows.map((r) => r.original);
   const anyFilter = globalFilter || colFilterState.length;
   const resetAll = () => { setGlobalFilter(''); setColFilters({}); setSorting([]); };
@@ -79,15 +90,16 @@ export default function DataTable({ columns, data, loading, searchPlaceholder = 
         {toolbarRight}
       </div>
 
-      <div className="overflow-auto max-h-[calc(100vh-290px)] min-h-[200px]">
+      <div className="isolate overflow-auto max-h-[calc(100vh-290px)] min-h-[200px]">
         <table className="w-full border-separate border-spacing-0 text-left">
-          <thead className="sticky top-0 z-20">
-            <tr>
+          <thead className="sticky top-0 z-30">
+            <tr ref={headRef}>
               {table.getHeaderGroups()[0].headers.map((h, idx) => {
                 const col = h.column.columnDef.meta?.col; const fixed = h.column.columnDef.meta?.fixed; const sorted = h.column.getIsSorted();
-                const stick = fixed === 'act' ? 'sticky right-0 z-20 shadow-[-6px_0_8px_-6px_rgba(0,0,0,.08)]' : (stickyFirst && idx === (selectable ? 1 : 0) + (expand ? 1 : 0) ? 'sticky z-20 ' : '');
+                const isStick = fixed !== 'act' && stickyFirst && idx < stickN; const isLast = isStick && idx === stickN - 1;
+                const stick = fixed === 'act' ? 'sticky right-0 z-30 shadow-[-6px_0_8px_-6px_rgba(0,0,0,.08)]' : (isStick ? cn('sticky z-30', isLast && 'shadow-[6px_0_8px_-6px_rgba(0,0,0,.10)]') : '');
                 return (
-                  <th key={h.id} className={cn('th', isRight(col || {}) && 'text-right', stick)} style={stick.includes('left') || (stick && fixed !== 'act') ? { left: (selectable ? 34 : 0) + (expand ? 30 : 0) } : undefined} onClick={h.column.getCanSort() ? h.column.getToggleSortingHandler() : undefined} aria-sort={sorted === 'asc' ? 'ascending' : sorted === 'desc' ? 'descending' : 'none'}>
+                  <th key={h.id} className={cn('th', isRight(col || {}) && 'text-right', stick)} style={isStick ? { left: lefts[idx] || 0 } : undefined} onClick={h.column.getCanSort() ? h.column.getToggleSortingHandler() : undefined} aria-sort={sorted === 'asc' ? 'ascending' : sorted === 'desc' ? 'descending' : 'none'}>
                     <span className={cn('inline-flex items-center gap-1', h.column.getCanSort() && 'cursor-pointer hover:text-slate-800')}>{flexRender(h.column.columnDef.header, h.getContext())}{h.column.getCanSort() && (sorted === 'asc' ? <ArrowUp size={11} className="text-primary-600" /> : sorted === 'desc' ? <ArrowDown size={11} className="text-primary-600" /> : <ArrowUpDown size={11} className="opacity-30" />)}{sorted && sorting.length > 1 && <sup className="text-[9px] text-primary-600">{h.column.getSortIndex() + 1}</sup>}</span>
                   </th>
                 );
@@ -100,7 +112,7 @@ export default function DataTable({ columns, data, loading, searchPlaceholder = 
           <tbody>
             {loading && Array.from({ length: 8 }).map((_, i) => (<tr key={i}>{visibleLeaf.map((c) => (<td key={c.id} className="td"><div className="h-3 rounded bg-slate-100 animate-pulse" style={{ width: 40 + ((i * 17 + c.id.length * 11) % 50) + '%' }} /></td>))}</tr>))}
             {!loading && table.getRowModel().rows.map((row) => (
-              <RowGroup key={row.id} row={row} expand={expand} expanded={!!expanded[row.id]} onRowClick={onRowClick} colSpan={visibleLeaf.length} stickyFirst={stickyFirst} selectable={selectable} />
+              <RowGroup key={row.id} row={row} expand={expand} expanded={!!expanded[row.id]} onRowClick={onRowClick} colSpan={visibleLeaf.length} stickyFirst={stickyFirst} stickN={stickN} lefts={lefts} />
             ))}
           </tbody>
           {footerTotals && !loading && fcount > 0 && <tfoot className="sticky bottom-0 z-20"><tr>{visibleLeaf.map((c, i) => <td key={c.id} className={cn('px-2.5 py-1.5 text-[12px] font-semibold bg-slate-50 border-t border-slate-200', isRight(c.columnDef.meta?.col || {}) && 'text-right')}>{i === 0 ? 'Total' : footerTotals(filteredRows.map((r) => r.original))[c.id] ?? ''}</td>)}</tr></tfoot>}
@@ -132,16 +144,16 @@ export default function DataTable({ columns, data, loading, searchPlaceholder = 
   );
 }
 
-function RowGroup({ row, expand, expanded, onRowClick, colSpan, stickyFirst, selectable }) {
-  const cells = row.getVisibleCells(); const firstIdx = (selectable ? 1 : 0) + (expand ? 1 : 0);
-  const offset = (selectable ? 34 : 0) + (expand ? 30 : 0);
+function RowGroup({ row, expand, expanded, onRowClick, colSpan, stickyFirst, stickN, lefts }) {
+  const cells = row.getVisibleCells();
   return (
     <>
       <tr className={cn('group bg-white hover:bg-primary-50/40 transition-colors', onRowClick && 'cursor-pointer', row.getIsSelected() && '!bg-primary-50')} onClick={() => onRowClick && onRowClick(row.original)}>
         {cells.map((c, i) => {
           const col = c.column.columnDef.meta?.col; const fixed = c.column.columnDef.meta?.fixed;
-          const cls = fixed === 'act' ? 'sticky right-0 bg-white group-hover:bg-primary-50 shadow-[-6px_0_8px_-6px_rgba(0,0,0,.06)]' : (stickyFirst && i === firstIdx ? 'sticky bg-white group-hover:bg-primary-50 z-10' : '');
-          return <td key={c.id} className={cn('td', isRight(col || {}) && 'text-right tabular-nums', cls)} style={stickyFirst && i === firstIdx && fixed !== 'act' ? { left: offset } : undefined}>{flexRender(c.column.columnDef.cell, c.getContext())}</td>;
+          const isStick = fixed !== 'act' && stickyFirst && i < stickN; const isLast = isStick && i === stickN - 1;
+          const cls = fixed === 'act' ? 'sticky right-0 z-10 bg-white group-hover:bg-primary-50 shadow-[-6px_0_8px_-6px_rgba(0,0,0,.06)]' : (isStick ? cn('sticky z-10 bg-white group-hover:bg-primary-50', row.getIsSelected() && '!bg-primary-50', isLast && 'shadow-[6px_0_8px_-6px_rgba(0,0,0,.08)]') : '');
+          return <td key={c.id} className={cn('td', isRight(col || {}) && 'text-right tabular-nums', cls)} style={isStick ? { left: lefts[i] || 0 } : undefined}>{flexRender(c.column.columnDef.cell, c.getContext())}</td>;
         })}
       </tr>
       <AnimatePresence initial={false}>
