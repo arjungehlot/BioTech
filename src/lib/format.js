@@ -1,0 +1,11 @@
+import { format, parseISO, isValid } from 'date-fns';
+export const TODAY_ISO = () => format(new Date(), 'yyyy-MM-dd');
+export const inr = (n) => '₹' + Number(n || 0).toLocaleString('en-IN', { maximumFractionDigits: 2, minimumFractionDigits: 0 });
+export const num = (n, d = 0) => (n === '' || n == null || isNaN(n) ? '–' : Number(n).toLocaleString('en-IN', { maximumFractionDigits: d }));
+export const fmtDate = (s, f = 'dd MMM yyyy') => { if (!s) return '–'; try { const d = typeof s === 'string' ? parseISO(s) : s; return isValid(d) ? format(d, f) : String(s); } catch { return String(s); } };
+export const fmtDateTime = (s) => fmtDate(s, 'dd MMM yyyy, hh:mm a');
+export const pct = (n, d = 1) => (n == null || isNaN(n) ? '–' : Number(n).toFixed(d) + '%');
+export const round2 = (n) => Math.round((Number(n) || 0) * 100) / 100;
+export const safeDiv = (a, b) => (b ? a / b : 0);
+export const cn = (...c) => c.filter(Boolean).join(' ');
+export const compact = (n) => new Intl.NumberFormat('en-IN', { notation: 'compact', maximumFractionDigits: 1 }).format(n || 0);

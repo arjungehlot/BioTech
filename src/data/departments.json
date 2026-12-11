@@ -1,0 +1,74 @@
+[
+ {
+  "id": "DEP-001",
+  "name": "Laboratory",
+  "head": "",
+  "defaultRoleId": "ROLE-003",
+  "description": "Laboratory department",
+  "status": "Active"
+ },
+ {
+  "id": "DEP-002",
+  "name": "Greenhouse & Nursery",
+  "head": "",
+  "defaultRoleId": "ROLE-005",
+  "description": "Greenhouse & Nursery department",
+  "status": "Active"
+ },
+ {
+  "id": "DEP-003",
+  "name": "Quality Control",
+  "head": "",
+  "defaultRoleId": "ROLE-006",
+  "description": "Quality Control department",
+  "status": "Active"
+ },
+ {
+  "id": "DEP-004",
+  "name": "Stores & Purchase",
+  "head": "",
+  "defaultRoleId": "ROLE-007",
+  "description": "Stores & Purchase department",
+  "status": "Active"
+ },
+ {
+  "id": "DEP-005",
+  "name": "Sales & Marketing",
+  "head": "",
+  "defaultRoleId": "ROLE-008",
+  "description": "Sales & Marketing department",
+  "status": "Active"
+ },
+ {
+  "id": "DEP-006",
+  "name": "Dispatch & Logistics",
+  "head": "",
+  "defaultRoleId": "ROLE-009",
+  "description": "Dispatch & Logistics department",
+  "status": "Active"
+ },
+ {
+  "id": "DEP-007",
+  "name": "Accounts & Finance",
+  "head": "",
+  "defaultRoleId": "ROLE-010",
+  "description": "Accounts & Finance department",
+  "status": "Active"
+ },
+ {
+  "id": "DEP-008",
+  "name": "HR & Admin",
+  "head": "",
+  "defaultRoleId": "ROLE-011",
+  "description": "HR & Admin department",
+  "status": "Active"
+ },
+ {
+  "id": "DEP-009",
+  "name": "Management",
+  "head": "",
+  "defaultRoleId": "ROLE-002",
+  "description": "Management department",
+  "status": "Active"
+ }
+]

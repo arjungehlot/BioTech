@@ -1,0 +1,189 @@
+[
+ {
+  "id": "HA-001",
+  "stage": "Primary",
+  "recordId": "PH-001",
+  "batchId": "RB-G9-2026-001",
+  "date": "2026-07-15",
+  "activity": "Watering",
+  "mortalityQty": 0,
+  "notes": "Misting 4 times daily, humidity > 85%",
+  "performedById": "EMP-008"
+ },
+ {
+  "id": "HA-002",
+  "stage": "Primary",
+  "recordId": "PH-001",
+  "batchId": "RB-G9-2026-001",
+  "date": "2026-07-22",
+  "activity": "Nutrition",
+  "mortalityQty": 0,
+  "notes": "Foliar 19:19:19 @ 1 g/L",
+  "performedById": "EMP-007"
+ },
+ {
+  "id": "HA-003",
+  "stage": "Secondary",
+  "recordId": "SH-001",
+  "batchId": "RB-G9-2026-001",
+  "date": "2026-08-30",
+  "activity": "Spraying",
+  "mortalityQty": 0,
+  "notes": "Carbendazim 1 g/L",
+  "performedById": "EMP-007"
+ },
+ {
+  "id": "HA-004",
+  "stage": "Primary",
+  "recordId": "PH-002",
+  "batchId": "RB-G9-2026-001",
+  "date": "2026-07-15",
+  "activity": "Watering",
+  "mortalityQty": 0,
+  "notes": "Misting 4 times daily, humidity > 85%",
+  "performedById": "EMP-008"
+ },
+ {
+  "id": "HA-005",
+  "stage": "Primary",
+  "recordId": "PH-002",
+  "batchId": "RB-G9-2026-001",
+  "date": "2026-07-22",
+  "activity": "Nutrition",
+  "mortalityQty": 0,
+  "notes": "Foliar 19:19:19 @ 1 g/L",
+  "performedById": "EMP-007"
+ },
+ {
+  "id": "HA-006",
+  "stage": "Secondary",
+  "recordId": "SH-002",
+  "batchId": "RB-G9-2026-001",
+  "date": "2026-08-30",
+  "activity": "Spraying",
+  "mortalityQty": 0,
+  "notes": "Carbendazim 1 g/L",
+  "performedById": "EMP-007"
+ },
+ {
+  "id": "HA-007",
+  "stage": "Primary",
+  "recordId": "PH-003",
+  "batchId": "RB-G9-2026-002",
+  "date": "2026-08-18",
+  "activity": "Watering",
+  "mortalityQty": 0,
+  "notes": "Misting 4 times daily, humidity > 85%",
+  "performedById": "EMP-008"
+ },
+ {
+  "id": "HA-008",
+  "stage": "Primary",
+  "recordId": "PH-003",
+  "batchId": "RB-G9-2026-002",
+  "date": "2026-08-25",
+  "activity": "Nutrition",
+  "mortalityQty": 0,
+  "notes": "Foliar 19:19:19 @ 1 g/L",
+  "performedById": "EMP-007"
+ },
+ {
+  "id": "HA-009",
+  "stage": "Secondary",
+  "recordId": "SH-003",
+  "batchId": "RB-G9-2026-002",
+  "date": "2026-10-02",
+  "activity": "Spraying",
+  "mortalityQty": 0,
+  "notes": "Carbendazim 1 g/L",
+  "performedById": "EMP-007"
+ },
+ {
+  "id": "HA-010",
+  "stage": "Primary",
+  "recordId": "PH-004",
+  "batchId": "RB-G9-2026-002",
+  "date": "2026-08-18",
+  "activity": "Watering",
+  "mortalityQty": 0,
+  "notes": "Misting 4 times daily, humidity > 85%",
+  "performedById": "EMP-008"
+ },
+ {
+  "id": "HA-011",
+  "stage": "Primary",
+  "recordId": "PH-004",
+  "batchId": "RB-G9-2026-002",
+  "date": "2026-08-25",
+  "activity": "Nutrition",
+  "mortalityQty": 0,
+  "notes": "Foliar 19:19:19 @ 1 g/L",
+  "performedById": "EMP-007"
+ },
+ {
+  "id": "HA-012",
+  "stage": "Secondary",
+  "recordId": "SH-004",
+  "batchId": "RB-G9-2026-002",
+  "date": "2026-10-02",
+  "activity": "Spraying",
+  "mortalityQty": 0,
+  "notes": "Carbendazim 1 g/L",
+  "performedById": "EMP-007"
+ },
+ {
+  "id": "HA-013",
+  "stage": "Primary",
+  "recordId": "PH-005",
+  "batchId": "RB-G9-2026-003",
+  "date": "2026-09-13",
+  "activity": "Watering",
+  "mortalityQty": 0,
+  "notes": "Misting 4 times daily, humidity > 85%",
+  "performedById": "EMP-008"
+ },
+ {
+  "id": "HA-014",
+  "stage": "Primary",
+  "recordId": "PH-005",
+  "batchId": "RB-G9-2026-003",
+  "date": "2026-09-20",
+  "activity": "Nutrition",
+  "mortalityQty": 0,
+  "notes": "Foliar 19:19:19 @ 1 g/L",
+  "performedById": "EMP-007"
+ },
+ {
+  "id": "HA-015",
+  "stage": "Secondary",
+  "recordId": "SH-005",
+  "batchId": "RB-G9-2026-003",
+  "date": "2026-10-26",
+  "activity": "Spraying",
+  "mortalityQty": 0,
+  "notes": "Carbendazim 1 g/L",
+  "performedById": "EMP-007"
+ },
+ {
+  "id": "HA-016",
+  "stage": "Primary",
+  "recordId": "PH-006",
+  "batchId": "RB-G9-2026-004",
+  "date": "2026-11-08",
+  "activity": "Watering",
+  "mortalityQty": 0,
+  "notes": "Misting 4 times daily, humidity > 85%",
+  "performedById": "EMP-008"
+ },
+ {
+  "id": "HA-017",
+  "stage": "Primary",
+  "recordId": "PH-006",
+  "batchId": "RB-G9-2026-004",
+  "date": "2026-11-15",
+  "activity": "Nutrition",
+  "mortalityQty": 0,
+  "notes": "Foliar 19:19:19 @ 1 g/L",
+  "performedById": "EMP-007"
+ }
+]

@@ -1,0 +1,65 @@
+[
+ {
+  "id": "BILL-001",
+  "billNo": "INV/4000",
+  "date": "2026-02-17",
+  "supplierId": "SUP-001",
+  "poId": "PO-2026-001",
+  "amount": 86730,
+  "dueDate": "2026-03-19"
+ },
+ {
+  "id": "BILL-002",
+  "billNo": "INV/4013",
+  "date": "2026-03-14",
+  "supplierId": "SUP-001",
+  "poId": "PO-2026-002",
+  "amount": 5605,
+  "dueDate": "2026-04-13"
+ },
+ {
+  "id": "BILL-003",
+  "billNo": "INV/4026",
+  "date": "2026-04-17",
+  "supplierId": "SUP-001",
+  "poId": "PO-2026-003",
+  "amount": 2124,
+  "dueDate": "2026-05-17"
+ },
+ {
+  "id": "BILL-004",
+  "billNo": "INV/4039",
+  "date": "2026-05-16",
+  "supplierId": "SUP-003",
+  "poId": "PO-2026-004",
+  "amount": 65490,
+  "dueDate": "2026-06-15"
+ },
+ {
+  "id": "BILL-005",
+  "billNo": "INV/4052",
+  "date": "2026-06-11",
+  "supplierId": "SUP-004",
+  "poId": "PO-2026-005",
+  "amount": 89680,
+  "dueDate": "2026-07-11"
+ },
+ {
+  "id": "BILL-006",
+  "billNo": "INV/4065",
+  "date": "2026-07-08",
+  "supplierId": "SUP-002",
+  "poId": "PO-2026-006",
+  "amount": 29264,
+  "dueDate": "2026-08-07"
+ },
+ {
+  "id": "BILL-007",
+  "billNo": "INV/4078",
+  "date": "2026-08-07",
+  "supplierId": "SUP-007",
+  "poId": "PO-2026-007",
+  "amount": 19234,
+  "dueDate": "2026-09-06"
+ }
+]

@@ -1,0 +1,122 @@
+[
+ {
+  "id": "ENQ-001",
+  "date": "2026-11-01",
+  "customerId": "CUS-003",
+  "productId": "PRD-001",
+  "qty": 2000,
+  "expectedPrice": 14,
+  "followUpDate": "2026-12-01",
+  "salespersonId": "EMP-011",
+  "status": "New",
+  "notes": "Interested in booking for February planting season."
+ },
+ {
+  "id": "ENQ-002",
+  "date": "2026-11-05",
+  "customerId": "CUS-008",
+  "productId": "PRD-001",
+  "qty": 1000,
+  "expectedPrice": 14,
+  "followUpDate": "2026-12-02",
+  "salespersonId": "EMP-011",
+  "status": "Lost",
+  "notes": ""
+ },
+ {
+  "id": "ENQ-003",
+  "date": "2026-11-09",
+  "customerId": "CUS-013",
+  "productId": "PRD-001",
+  "qty": 2000,
+  "expectedPrice": 16,
+  "followUpDate": "2026-12-03",
+  "salespersonId": "EMP-011",
+  "status": "Quoted",
+  "notes": ""
+ },
+ {
+  "id": "ENQ-004",
+  "date": "2026-11-13",
+  "customerId": "CUS-018",
+  "productId": "PRD-001",
+  "qty": 5000,
+  "expectedPrice": 16,
+  "followUpDate": "2026-12-04",
+  "salespersonId": "EMP-011",
+  "status": "Lost",
+  "notes": "Interested in booking for February planting season."
+ },
+ {
+  "id": "ENQ-005",
+  "date": "2026-11-17",
+  "customerId": "CUS-023",
+  "productId": "PRD-001",
+  "qty": 1000,
+  "expectedPrice": 14,
+  "followUpDate": "2026-12-05",
+  "salespersonId": "EMP-011",
+  "status": "Converted",
+  "notes": ""
+ },
+ {
+  "id": "ENQ-006",
+  "date": "2026-11-21",
+  "customerId": "CUS-028",
+  "productId": "PRD-001",
+  "qty": 5000,
+  "expectedPrice": 15,
+  "followUpDate": "2026-12-06",
+  "salespersonId": "EMP-011",
+  "status": "Converted",
+  "notes": ""
+ },
+ {
+  "id": "ENQ-007",
+  "date": "2026-11-25",
+  "customerId": "CUS-033",
+  "productId": "PRD-001",
+  "qty": 1000,
+  "expectedPrice": 14,
+  "followUpDate": "2026-12-07",
+  "salespersonId": "EMP-011",
+  "status": "Lost",
+  "notes": "Interested in booking for February planting season."
+ },
+ {
+  "id": "ENQ-008",
+  "date": "2026-11-29",
+  "customerId": "CUS-038",
+  "productId": "PRD-001",
+  "qty": 1000,
+  "expectedPrice": 14,
+  "followUpDate": "2026-12-08",
+  "salespersonId": "EMP-011",
+  "status": "Follow-up",
+  "notes": ""
+ },
+ {
+  "id": "ENQ-009",
+  "date": "2026-12-03",
+  "customerId": "CUS-003",
+  "productId": "PRD-001",
+  "qty": 3000,
+  "expectedPrice": 15,
+  "followUpDate": "2026-12-09",
+  "salespersonId": "EMP-011",
+  "status": "Lost",
+  "notes": ""
+ },
+ {
+  "id": "ENQ-010",
+  "date": "2026-12-07",
+  "customerId": "CUS-008",
+  "productId": "PRD-001",
+  "qty": 3000,
+  "expectedPrice": 14,
+  "followUpDate": "2026-12-10",
+  "salespersonId": "EMP-011",
+  "status": "Lost",
+  "notes": "Interested in booking for February planting season."
+ }
+]

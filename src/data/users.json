@@ -1,0 +1,90 @@
+[
+ {
+  "id": "USR-001",
+  "name": "Rajendra Ghatge",
+  "email": "rajendra.ghatge@ruddhibiotech.example",
+  "roleId": "ROLE-001",
+  "employeeId": "EMP-015",
+  "status": "Active"
+ },
+ {
+  "id": "USR-002",
+  "name": "Smita Joshi",
+  "email": "smita.joshi@ruddhibiotech.example",
+  "roleId": "ROLE-002",
+  "employeeId": "EMP-014",
+  "status": "Active"
+ },
+ {
+  "id": "USR-003",
+  "name": "Dr. Sunita Patil",
+  "email": "dr.sunita.patil@ruddhibiotech.example",
+  "roleId": "ROLE-003",
+  "employeeId": "EMP-001",
+  "status": "Active"
+ },
+ {
+  "id": "USR-004",
+  "name": "Pooja Shinde",
+  "email": "pooja.shinde@ruddhibiotech.example",
+  "roleId": "ROLE-004",
+  "employeeId": "EMP-003",
+  "status": "Active"
+ },
+ {
+  "id": "USR-005",
+  "name": "Santosh More",
+  "email": "santosh.more@ruddhibiotech.example",
+  "roleId": "ROLE-005",
+  "employeeId": "EMP-006",
+  "status": "Active"
+ },
+ {
+  "id": "USR-006",
+  "name": "Kavita Desai",
+  "email": "kavita.desai@ruddhibiotech.example",
+  "roleId": "ROLE-006",
+  "employeeId": "EMP-009",
+  "status": "Active"
+ },
+ {
+  "id": "USR-007",
+  "name": "Prakash Chavan",
+  "email": "prakash.chavan@ruddhibiotech.example",
+  "roleId": "ROLE-007",
+  "employeeId": "EMP-010",
+  "status": "Active"
+ },
+ {
+  "id": "USR-008",
+  "name": "Swapnil Bhosale",
+  "email": "swapnil.bhosale@ruddhibiotech.example",
+  "roleId": "ROLE-008",
+  "employeeId": "EMP-011",
+  "status": "Active"
+ },
+ {
+  "id": "USR-009",
+  "name": "Mahesh Kadam",
+  "email": "mahesh.kadam@ruddhibiotech.example",
+  "roleId": "ROLE-009",
+  "employeeId": "EMP-012",
+  "status": "Active"
+ },
+ {
+  "id": "USR-010",
+  "name": "Anita Salunkhe",
+  "email": "anita.salunkhe@ruddhibiotech.example",
+  "roleId": "ROLE-010",
+  "employeeId": "EMP-013",
+  "status": "Active"
+ },
+ {
+  "id": "USR-011",
+  "name": "Smita Joshi",
+  "email": "smita.joshi@ruddhibiotech.example",
+  "roleId": "ROLE-011",
+  "employeeId": "EMP-014",
+  "status": "Active"
+ }
+]

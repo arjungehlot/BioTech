@@ -1,0 +1,162 @@
+[
+ {
+  "id": "EXPN-001",
+  "date": "2026-06-05",
+  "category": "Electricity",
+  "description": "Electricity – monthly",
+  "amount": 54500,
+  "paidTo": "MSEDCL",
+  "mode": "Bank Transfer",
+  "status": "Paid"
+ },
+ {
+  "id": "EXPN-002",
+  "date": "2026-06-17",
+  "category": "Salaries",
+  "description": "Salaries – monthly",
+  "amount": 41500,
+  "paidTo": "Service provider",
+  "mode": "UPI",
+  "status": "Paid"
+ },
+ {
+  "id": "EXPN-003",
+  "date": "2026-06-29",
+  "category": "Transport",
+  "description": "Transport – monthly",
+  "amount": 89000,
+  "paidTo": "MSEDCL",
+  "mode": "UPI",
+  "status": "Paid"
+ },
+ {
+  "id": "EXPN-004",
+  "date": "2026-07-11",
+  "category": "Repairs & Maintenance",
+  "description": "Repairs & Maintenance – monthly",
+  "amount": 57000,
+  "paidTo": "Local vendor",
+  "mode": "Cash",
+  "status": "Paid"
+ },
+ {
+  "id": "EXPN-005",
+  "date": "2026-07-23",
+  "category": "Lab Consumables",
+  "description": "Lab Consumables – monthly",
+  "amount": 78000,
+  "paidTo": "MSEDCL",
+  "mode": "Bank Transfer",
+  "status": "Paid"
+ },
+ {
+  "id": "EXPN-006",
+  "date": "2026-08-04",
+  "category": "Telephone & Internet",
+  "description": "Telephone & Internet – monthly",
+  "amount": 18000,
+  "paidTo": "Staff",
+  "mode": "UPI",
+  "status": "Paid"
+ },
+ {
+  "id": "EXPN-007",
+  "date": "2026-08-16",
+  "category": "Professional Fees",
+  "description": "Professional Fees – monthly",
+  "amount": 82500,
+  "paidTo": "Local vendor",
+  "mode": "Bank Transfer",
+  "status": "Paid"
+ },
+ {
+  "id": "EXPN-008",
+  "date": "2026-08-28",
+  "category": "Fuel",
+  "description": "Fuel – monthly",
+  "amount": 59000,
+  "paidTo": "Service provider",
+  "mode": "Cash",
+  "status": "Paid"
+ },
+ {
+  "id": "EXPN-009",
+  "date": "2026-09-09",
+  "category": "Rent",
+  "description": "Rent – monthly",
+  "amount": 17000,
+  "paidTo": "Service provider",
+  "mode": "UPI",
+  "status": "Paid"
+ },
+ {
+  "id": "EXPN-010",
+  "date": "2026-09-21",
+  "category": "Miscellaneous",
+  "description": "Miscellaneous – monthly",
+  "amount": 65000,
+  "paidTo": "Local vendor",
+  "mode": "Bank Transfer",
+  "status": "Paid"
+ },
+ {
+  "id": "EXPN-011",
+  "date": "2026-10-03",
+  "category": "Electricity",
+  "description": "Electricity – monthly",
+  "amount": 4000,
+  "paidTo": "Local vendor",
+  "mode": "Cash",
+  "status": "Paid"
+ },
+ {
+  "id": "EXPN-012",
+  "date": "2026-10-15",
+  "category": "Salaries",
+  "description": "Salaries – monthly",
+  "amount": 55500,
+  "paidTo": "Local vendor",
+  "mode": "Cash",
+  "status": "Paid"
+ },
+ {
+  "id": "EXPN-013",
+  "date": "2026-10-27",
+  "category": "Transport",
+  "description": "Transport – monthly",
+  "amount": 81500,
+  "paidTo": "Service provider",
+  "mode": "Cash",
+  "status": "Paid"
+ },
+ {
+  "id": "EXPN-014",
+  "date": "2026-11-08",
+  "category": "Repairs & Maintenance",
+  "description": "Repairs & Maintenance – monthly",
+  "amount": 16500,
+  "paidTo": "Service provider",
+  "mode": "UPI",
+  "status": "Paid"
+ },
+ {
+  "id": "EXPN-015",
+  "date": "2026-11-20",
+  "category": "Lab Consumables",
+  "description": "Lab Consumables – monthly",
+  "amount": 26000,
+  "paidTo": "Service provider",
+  "mode": "Bank Transfer",
+  "status": "Paid"
+ },
+ {
+  "id": "EXPN-016",
+  "date": "2026-12-02",
+  "category": "Telephone & Internet",
+  "description": "Telephone & Internet – monthly",
+  "amount": 49500,
+  "paidTo": "Service provider",
+  "mode": "UPI",
+  "status": "Paid"
+ }
+]

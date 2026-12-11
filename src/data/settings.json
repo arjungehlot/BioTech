@@ -1,0 +1,29 @@
+{
+ "numbering": {},
+ "defaultTaxPct": 5,
+ "thresholds": {
+  "expiryDays": 60,
+  "calibrationDays": 30,
+  "docExpiryDays": 60,
+  "stagnantBatchDays": 45,
+  "hardeningDueDays": 7
+ },
+ "notifications": {
+  "lowStock": true,
+  "expiry": true,
+  "pendingQc": true,
+  "delays": true,
+  "hardening": true,
+  "orders": true,
+  "dispatch": true,
+  "payments": true,
+  "complaints": true,
+  "calibration": true,
+  "documents": true
+ },
+ "preferences": {
+  "theme": "light",
+  "density": "compact",
+  "pageSize": 25
+ }
+}

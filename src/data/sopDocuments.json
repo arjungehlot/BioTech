@@ -1,0 +1,98 @@
+[
+ {
+  "id": "SOP-001",
+  "title": "Media Preparation & Sterilization",
+  "docType": "SOP",
+  "version": "v1.0",
+  "department": "Laboratory",
+  "effectiveDate": "2025-04-01",
+  "expiryDate": "2028-02-07",
+  "owner": "EMP-001",
+  "status": "Effective",
+  "description": "Controlled document describing the approved media preparation & sterilization for the facility. Review annually or whenever the process changes."
+ },
+ {
+  "id": "SOP-002",
+  "title": "Mother Plant Selection & Virus Indexing",
+  "docType": "SOP",
+  "version": "v3.0",
+  "department": "Laboratory",
+  "effectiveDate": "2025-04-26",
+  "expiryDate": "2027-05-06",
+  "owner": "EMP-001",
+  "status": "Effective",
+  "description": "Controlled document describing the approved mother plant selection & virus indexing for the facility. Review annually or whenever the process changes."
+ },
+ {
+  "id": "SOP-003",
+  "title": "Primary Hardening Procedure",
+  "docType": "SOP",
+  "version": "v1.0",
+  "department": "Greenhouse & Nursery",
+  "effectiveDate": "2025-05-21",
+  "expiryDate": "2028-03-04",
+  "owner": "EMP-001",
+  "status": "Effective",
+  "description": "Controlled document describing the approved primary hardening procedure for the facility. Review annually or whenever the process changes."
+ },
+ {
+  "id": "SOP-004",
+  "title": "Secondary Hardening & Nursery Care",
+  "docType": "SOP",
+  "version": "v3.0",
+  "department": "Greenhouse & Nursery",
+  "effectiveDate": "2025-06-15",
+  "expiryDate": "2027-05-31",
+  "owner": "EMP-001",
+  "status": "Effective",
+  "description": "Controlled document describing the approved secondary hardening & nursery care for the facility. Review annually or whenever the process changes."
+ },
+ {
+  "id": "SOP-005",
+  "title": "Final QC Inspection & Batch Release",
+  "docType": "SOP",
+  "version": "v3.0",
+  "department": "Quality Control",
+  "effectiveDate": "2025-07-10",
+  "expiryDate": "2027-08-26",
+  "owner": "EMP-001",
+  "status": "Effective",
+  "description": "Controlled document describing the approved final qc inspection & batch release for the facility. Review annually or whenever the process changes."
+ },
+ {
+  "id": "SOP-006",
+  "title": "Packing & Dispatch of Plantlets",
+  "docType": "SOP",
+  "version": "v3.0",
+  "department": "Dispatch & Logistics",
+  "effectiveDate": "2025-08-04",
+  "expiryDate": "2028-01-29",
+  "owner": "EMP-001",
+  "status": "Effective",
+  "description": "Controlled document describing the approved packing & dispatch of plantlets for the facility. Review annually or whenever the process changes."
+ },
+ {
+  "id": "SOP-007",
+  "title": "Laboratory Hygiene Policy",
+  "docType": "Policy",
+  "version": "v3.0",
+  "department": "Laboratory",
+  "effectiveDate": "2025-08-29",
+  "expiryDate": "2027-01-01",
+  "owner": "EMP-001",
+  "status": "Effective",
+  "description": "Controlled document describing the approved laboratory hygiene policy for the facility. Review annually or whenever the process changes."
+ },
+ {
+  "id": "SOP-008",
+  "title": "Complaint Handling Procedure",
+  "docType": "SOP",
+  "version": "v2.0",
+  "department": "Sales & Marketing",
+  "effectiveDate": "2025-09-23",
+  "expiryDate": "2027-04-12",
+  "owner": "EMP-001",
+  "status": "Effective",
+  "description": "Controlled document describing the approved complaint handling procedure for the facility. Review annually or whenever the process changes."
+ }
+]

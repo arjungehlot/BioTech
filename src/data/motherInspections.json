@@ -1,0 +1,90 @@
+[
+ {
+  "id": "MPI-001",
+  "motherPlantId": "MP-001",
+  "inspectionDate": "2025-11-01",
+  "inspectorId": "EMP-009",
+  "healthStatus": "Healthy",
+  "virusIndexing": "Negative",
+  "varietyVerified": "Yes",
+  "result": "Approved",
+  "remarks": "True-to-type, vigorous, disease-free."
+ },
+ {
+  "id": "MPI-002",
+  "motherPlantId": "MP-002",
+  "inspectionDate": "2025-11-19",
+  "inspectorId": "EMP-009",
+  "healthStatus": "Healthy",
+  "virusIndexing": "Negative",
+  "varietyVerified": "Yes",
+  "result": "Approved",
+  "remarks": "True-to-type, vigorous, disease-free."
+ },
+ {
+  "id": "MPI-003",
+  "motherPlantId": "MP-003",
+  "inspectionDate": "2025-12-07",
+  "inspectorId": "EMP-009",
+  "healthStatus": "Healthy",
+  "virusIndexing": "Negative",
+  "varietyVerified": "Yes",
+  "result": "Approved",
+  "remarks": "True-to-type, vigorous, disease-free."
+ },
+ {
+  "id": "MPI-004",
+  "motherPlantId": "MP-004",
+  "inspectionDate": "2025-12-25",
+  "inspectorId": "EMP-009",
+  "healthStatus": "Healthy",
+  "virusIndexing": "Negative",
+  "varietyVerified": "Yes",
+  "result": "Approved",
+  "remarks": "True-to-type, vigorous, disease-free."
+ },
+ {
+  "id": "MPI-005",
+  "motherPlantId": "MP-005",
+  "inspectionDate": "2026-01-12",
+  "inspectorId": "EMP-009",
+  "healthStatus": "Healthy",
+  "virusIndexing": "Negative",
+  "varietyVerified": "Yes",
+  "result": "Approved",
+  "remarks": "True-to-type, vigorous, disease-free."
+ },
+ {
+  "id": "MPI-006",
+  "motherPlantId": "MP-006",
+  "inspectionDate": "2026-01-30",
+  "inspectorId": "EMP-009",
+  "healthStatus": "Under Observation",
+  "virusIndexing": "Pending",
+  "varietyVerified": "Yes",
+  "result": "Pending",
+  "remarks": "Awaiting virus indexing results."
+ },
+ {
+  "id": "MPI-007",
+  "motherPlantId": "MP-007",
+  "inspectionDate": "2026-02-17",
+  "inspectorId": "EMP-009",
+  "healthStatus": "Infected",
+  "virusIndexing": "Positive",
+  "varietyVerified": "Yes",
+  "result": "Rejected",
+  "remarks": "Symptoms of BBTV suspected; plant rejected from selection."
+ },
+ {
+  "id": "MPI-008",
+  "motherPlantId": "MP-008",
+  "inspectionDate": "2026-03-07",
+  "inspectorId": "EMP-009",
+  "healthStatus": "Healthy",
+  "virusIndexing": "Negative",
+  "varietyVerified": "Yes",
+  "result": "Approved",
+  "remarks": "True-to-type, vigorous, disease-free."
+ }
+]

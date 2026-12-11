@@ -1,0 +1,110 @@
+[
+ {
+  "id": "BNK-001",
+  "date": "2026-11-01",
+  "account": "SBI Current A/c (demo)",
+  "type": "Debit",
+  "amount": 87000,
+  "reference": "TXN691959",
+  "description": "Supplier payment"
+ },
+ {
+  "id": "BNK-002",
+  "date": "2026-11-04",
+  "account": "SBI Current A/c (demo)",
+  "type": "Credit",
+  "amount": 31000,
+  "reference": "TXN933534",
+  "description": "Customer receipt"
+ },
+ {
+  "id": "BNK-003",
+  "date": "2026-11-07",
+  "account": "SBI Current A/c (demo)",
+  "type": "Credit",
+  "amount": 29000,
+  "reference": "TXN112725",
+  "description": "Customer receipt"
+ },
+ {
+  "id": "BNK-004",
+  "date": "2026-11-10",
+  "account": "SBI Current A/c (demo)",
+  "type": "Debit",
+  "amount": 57000,
+  "reference": "TXN107840",
+  "description": "Supplier payment"
+ },
+ {
+  "id": "BNK-005",
+  "date": "2026-11-13",
+  "account": "SBI Current A/c (demo)",
+  "type": "Credit",
+  "amount": 76000,
+  "reference": "TXN544679",
+  "description": "Customer receipt"
+ },
+ {
+  "id": "BNK-006",
+  "date": "2026-11-16",
+  "account": "SBI Current A/c (demo)",
+  "type": "Credit",
+  "amount": 10000,
+  "reference": "TXN212516",
+  "description": "Customer receipt"
+ },
+ {
+  "id": "BNK-007",
+  "date": "2026-11-19",
+  "account": "SBI Current A/c (demo)",
+  "type": "Debit",
+  "amount": 53000,
+  "reference": "TXN842881",
+  "description": "Supplier payment"
+ },
+ {
+  "id": "BNK-008",
+  "date": "2026-11-22",
+  "account": "SBI Current A/c (demo)",
+  "type": "Credit",
+  "amount": 85000,
+  "reference": "TXN994159",
+  "description": "Customer receipt"
+ },
+ {
+  "id": "BNK-009",
+  "date": "2026-11-25",
+  "account": "SBI Current A/c (demo)",
+  "type": "Credit",
+  "amount": 16000,
+  "reference": "TXN241539",
+  "description": "Customer receipt"
+ },
+ {
+  "id": "BNK-010",
+  "date": "2026-11-28",
+  "account": "SBI Current A/c (demo)",
+  "type": "Debit",
+  "amount": 42000,
+  "reference": "TXN723903",
+  "description": "Supplier payment"
+ },
+ {
+  "id": "BNK-011",
+  "date": "2026-12-01",
+  "account": "SBI Current A/c (demo)",
+  "type": "Credit",
+  "amount": 16000,
+  "reference": "TXN306154",
+  "description": "Customer receipt"
+ },
+ {
+  "id": "BNK-012",
+  "date": "2026-12-04",
+  "account": "SBI Current A/c (demo)",
+  "type": "Credit",
+  "amount": 107000,
+  "reference": "TXN214547",
+  "description": "Customer receipt"
+ }
+]

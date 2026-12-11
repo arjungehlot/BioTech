@@ -1,0 +1,90 @@
+[
+ {
+  "id": "GRN-001",
+  "date": "2026-02-16",
+  "poId": "PO-2026-001",
+  "receivedQty": 4,
+  "lotNo": "LOT-001A",
+  "expiryDate": "2027-09-24",
+  "locationId": "LOC-005",
+  "status": "Completed",
+  "remarks": ""
+ },
+ {
+  "id": "GRN-002",
+  "date": "2026-03-13",
+  "poId": "PO-2026-002",
+  "receivedQty": 50,
+  "lotNo": "LOT-002A",
+  "expiryDate": "2028-01-03",
+  "locationId": "LOC-001",
+  "status": "Completed",
+  "remarks": ""
+ },
+ {
+  "id": "GRN-003",
+  "date": "2026-04-16",
+  "poId": "PO-2026-003",
+  "receivedQty": 100,
+  "lotNo": "LOT-003A",
+  "expiryDate": "2027-11-10",
+  "locationId": "LOC-001",
+  "status": "Completed",
+  "remarks": ""
+ },
+ {
+  "id": "GRN-004",
+  "date": "2026-05-15",
+  "poId": "PO-2026-004",
+  "receivedQty": 4000,
+  "lotNo": "LOT-004A",
+  "expiryDate": "2028-03-04",
+  "locationId": "LOC-003",
+  "status": "Completed",
+  "remarks": ""
+ },
+ {
+  "id": "GRN-005",
+  "date": "2026-06-10",
+  "poId": "PO-2026-005",
+  "receivedQty": 2000,
+  "lotNo": "LOT-005A",
+  "expiryDate": "2027-07-25",
+  "locationId": "LOC-009",
+  "status": "Completed",
+  "remarks": ""
+ },
+ {
+  "id": "GRN-006",
+  "date": "2026-07-07",
+  "poId": "PO-2026-006",
+  "receivedQty": 400,
+  "lotNo": "LOT-006A",
+  "expiryDate": "2027-08-14",
+  "locationId": "LOC-009",
+  "status": "Completed",
+  "remarks": ""
+ },
+ {
+  "id": "GRN-007",
+  "date": "2026-08-06",
+  "poId": "PO-2026-007",
+  "receivedQty": 48,
+  "lotNo": "LOT-007A",
+  "expiryDate": "2028-04-15",
+  "locationId": "LOC-009",
+  "status": "Completed",
+  "remarks": ""
+ },
+ {
+  "id": "GRN-008",
+  "date": "2026-12-11",
+  "poId": "PO-2026-008",
+  "receivedQty": 20,
+  "lotNo": "LOT-008A",
+  "expiryDate": "2028-03-31",
+  "locationId": "LOC-009",
+  "status": "Pending",
+  "remarks": "Awaiting quality check at store"
+ }
+]

@@ -1,0 +1,86 @@
+[
+ {
+  "id": "DSG-001",
+  "name": "Lab Manager",
+  "departmentId": "DEP-001",
+  "status": "Active"
+ },
+ {
+  "id": "DSG-002",
+  "name": "Senior Lab Technician",
+  "departmentId": "DEP-001",
+  "status": "Active"
+ },
+ {
+  "id": "DSG-003",
+  "name": "Lab Technician",
+  "departmentId": "DEP-001",
+  "status": "Active"
+ },
+ {
+  "id": "DSG-004",
+  "name": "Media Preparation Assistant",
+  "departmentId": "DEP-001",
+  "status": "Active"
+ },
+ {
+  "id": "DSG-005",
+  "name": "Nursery Manager",
+  "departmentId": "DEP-002",
+  "status": "Active"
+ },
+ {
+  "id": "DSG-006",
+  "name": "Nursery Supervisor",
+  "departmentId": "DEP-002",
+  "status": "Active"
+ },
+ {
+  "id": "DSG-007",
+  "name": "Nursery Worker",
+  "departmentId": "DEP-002",
+  "status": "Active"
+ },
+ {
+  "id": "DSG-008",
+  "name": "QC Officer",
+  "departmentId": "DEP-003",
+  "status": "Active"
+ },
+ {
+  "id": "DSG-009",
+  "name": "Store Manager",
+  "departmentId": "DEP-004",
+  "status": "Active"
+ },
+ {
+  "id": "DSG-010",
+  "name": "Sales Executive",
+  "departmentId": "DEP-005",
+  "status": "Active"
+ },
+ {
+  "id": "DSG-011",
+  "name": "Dispatch Executive",
+  "departmentId": "DEP-006",
+  "status": "Active"
+ },
+ {
+  "id": "DSG-012",
+  "name": "Accounts Executive",
+  "departmentId": "DEP-007",
+  "status": "Active"
+ },
+ {
+  "id": "DSG-013",
+  "name": "HR Manager",
+  "departmentId": "DEP-008",
+  "status": "Active"
+ },
+ {
+  "id": "DSG-014",
+  "name": "Managing Director",
+  "departmentId": "DEP-009",
+  "status": "Active"
+ }
+]

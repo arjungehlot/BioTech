@@ -1,0 +1,98 @@
+[
+ {
+  "id": "LOC-001",
+  "name": "Media Preparation Room",
+  "type": "Laboratory",
+  "section": "Lab Wing A",
+  "capacity": 40,
+  "status": "Active"
+ },
+ {
+  "id": "LOC-002",
+  "name": "Inoculation Room 1",
+  "type": "Laboratory",
+  "section": "Lab Wing A",
+  "capacity": 6,
+  "status": "Active"
+ },
+ {
+  "id": "LOC-003",
+  "name": "Growth Room 1",
+  "type": "Laboratory",
+  "section": "Lab Wing B",
+  "capacity": 2000,
+  "status": "Active"
+ },
+ {
+  "id": "LOC-004",
+  "name": "Growth Room 2",
+  "type": "Laboratory",
+  "section": "Lab Wing B",
+  "capacity": 2000,
+  "status": "Active"
+ },
+ {
+  "id": "LOC-005",
+  "name": "Primary Hardening Greenhouse GH-1",
+  "type": "Greenhouse",
+  "section": "Greenhouse Block",
+  "capacity": 120000,
+  "status": "Active"
+ },
+ {
+  "id": "LOC-006",
+  "name": "Primary Hardening Greenhouse GH-2",
+  "type": "Greenhouse",
+  "section": "Greenhouse Block",
+  "capacity": 120000,
+  "status": "Active"
+ },
+ {
+  "id": "LOC-007",
+  "name": "Secondary Nursery Shade-net N-1",
+  "type": "Nursery",
+  "section": "Nursery Block",
+  "capacity": 200000,
+  "status": "Active"
+ },
+ {
+  "id": "LOC-008",
+  "name": "Secondary Nursery Shade-net N-2",
+  "type": "Nursery",
+  "section": "Nursery Block",
+  "capacity": 200000,
+  "status": "Active"
+ },
+ {
+  "id": "LOC-009",
+  "name": "Main Store",
+  "type": "Store",
+  "section": "Store Block",
+  "capacity": 5000,
+  "status": "Active"
+ },
+ {
+  "id": "LOC-010",
+  "name": "Cold Room (4°C)",
+  "type": "Store",
+  "section": "Store Block",
+  "capacity": 300,
+  "status": "Active"
+ },
+ {
+  "id": "LOC-011",
+  "name": "Packing Hall",
+  "type": "Dispatch",
+  "section": "Dispatch Block",
+  "capacity": 50000,
+  "status": "Active"
+ },
+ {
+  "id": "LOC-012",
+  "name": "Mother Plant Block",
+  "type": "Field",
+  "section": "Mother Plant Garden",
+  "capacity": 600,
+  "status": "Active"
+ }
+]

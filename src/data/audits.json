@@ -1,0 +1,20 @@
+[
+ {
+  "id": "AUD-001",
+  "title": "Internal Quality Audit – Laboratory",
+  "type": "Internal",
+  "date": "2026-10-15",
+  "auditor": "Kavita Desai",
+  "findings": "2 minor observations on media record keeping.",
+  "status": "Closed"
+ },
+ {
+  "id": "AUD-002",
+  "title": "Internal Audit – Nursery",
+  "type": "Internal",
+  "date": "2026-12-18",
+  "auditor": "Kavita Desai",
+  "findings": "",
+  "status": "Planned"
+ }
+]

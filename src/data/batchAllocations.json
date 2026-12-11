@@ -1,0 +1,106 @@
+[
+ {
+  "id": "ALC-001",
+  "orderId": "SO-2026-001",
+  "batchId": "RB-G9-2026-001",
+  "qty": 4000,
+  "date": "2026-10-15",
+  "status": "Active"
+ },
+ {
+  "id": "ALC-002",
+  "orderId": "SO-2026-002",
+  "batchId": "RB-G9-2026-001",
+  "qty": 3000,
+  "date": "2026-10-19",
+  "status": "Active"
+ },
+ {
+  "id": "ALC-003",
+  "orderId": "SO-2026-003",
+  "batchId": "RB-G9-2026-001",
+  "qty": 2000,
+  "date": "2026-10-26",
+  "status": "Active"
+ },
+ {
+  "id": "ALC-004",
+  "orderId": "SO-2026-004",
+  "batchId": "RB-G9-2026-001",
+  "qty": 5000,
+  "date": "2026-11-03",
+  "status": "Active"
+ },
+ {
+  "id": "ALC-005",
+  "orderId": "SO-2026-005",
+  "batchId": "RB-G9-2026-001",
+  "qty": 1500,
+  "date": "2026-11-13",
+  "status": "Active"
+ },
+ {
+  "id": "ALC-006",
+  "orderId": "SO-2026-006",
+  "batchId": "RB-G9-2026-001",
+  "qty": 4000,
+  "date": "2026-11-19",
+  "status": "Active"
+ },
+ {
+  "id": "ALC-007",
+  "orderId": "SO-2026-007",
+  "batchId": "RB-G9-2026-001",
+  "qty": 1500,
+  "date": "2026-11-23",
+  "status": "Active"
+ },
+ {
+  "id": "ALC-008",
+  "orderId": "SO-2026-008",
+  "batchId": "RB-G9-2026-001",
+  "qty": 1500,
+  "date": "2026-11-27",
+  "status": "Active"
+ },
+ {
+  "id": "ALC-009",
+  "orderId": "SO-2026-009",
+  "batchId": "RB-G9-2026-001",
+  "qty": 1000,
+  "date": "2026-12-02",
+  "status": "Active"
+ },
+ {
+  "id": "ALC-010",
+  "orderId": "SO-2026-010",
+  "batchId": "RB-G9-2026-001",
+  "qty": 4000,
+  "date": "2026-12-04",
+  "status": "Active"
+ },
+ {
+  "id": "ALC-011",
+  "orderId": "SO-2026-011",
+  "batchId": "RB-G9-2026-001",
+  "qty": 750,
+  "date": "2026-12-05",
+  "status": "Active"
+ },
+ {
+  "id": "ALC-012",
+  "orderId": "SO-2026-017",
+  "batchId": "RB-G9-2026-002",
+  "qty": 4000,
+  "date": "2026-10-31",
+  "status": "Active"
+ },
+ {
+  "id": "ALC-013",
+  "orderId": "SO-2026-018",
+  "batchId": "RB-G9-2026-002",
+  "qty": 1500,
+  "date": "2026-12-01",
+  "status": "Active"
+ }
+]

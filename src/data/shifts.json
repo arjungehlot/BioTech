@@ -1,0 +1,23 @@
+[
+ {
+  "id": "SFT-001",
+  "name": "General Shift",
+  "start": "08:30",
+  "end": "17:30",
+  "status": "Active"
+ },
+ {
+  "id": "SFT-002",
+  "name": "Lab Early Shift",
+  "start": "07:00",
+  "end": "15:00",
+  "status": "Active"
+ },
+ {
+  "id": "SFT-003",
+  "name": "Greenhouse Shift",
+  "start": "06:30",
+  "end": "14:30",
+  "status": "Active"
+ }
+]

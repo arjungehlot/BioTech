@@ -1,0 +1,137 @@
+[
+ {
+  "id": "SAL-001",
+  "employeeId": "EMP-001",
+  "basic": 39000,
+  "hra": 15600,
+  "allowances": 23400,
+  "pf": 4680,
+  "pt": 200
+ },
+ {
+  "id": "SAL-002",
+  "employeeId": "EMP-002",
+  "basic": 21000,
+  "hra": 8400,
+  "allowances": 12600,
+  "pf": 2520,
+  "pt": 200
+ },
+ {
+  "id": "SAL-003",
+  "employeeId": "EMP-003",
+  "basic": 13000,
+  "hra": 5200,
+  "allowances": 7800,
+  "pf": 1560,
+  "pt": 0
+ },
+ {
+  "id": "SAL-004",
+  "employeeId": "EMP-004",
+  "basic": 12500,
+  "hra": 5000,
+  "allowances": 7500,
+  "pf": 1500,
+  "pt": 0
+ },
+ {
+  "id": "SAL-005",
+  "employeeId": "EMP-005",
+  "basic": 9500,
+  "hra": 3800,
+  "allowances": 5700,
+  "pf": 1140,
+  "pt": 0
+ },
+ {
+  "id": "SAL-006",
+  "employeeId": "EMP-006",
+  "basic": 26000,
+  "hra": 10400,
+  "allowances": 15600,
+  "pf": 3120,
+  "pt": 200
+ },
+ {
+  "id": "SAL-007",
+  "employeeId": "EMP-007",
+  "basic": 14000,
+  "hra": 5600,
+  "allowances": 8400,
+  "pf": 1680,
+  "pt": 0
+ },
+ {
+  "id": "SAL-008",
+  "employeeId": "EMP-008",
+  "basic": 8500,
+  "hra": 3400,
+  "allowances": 5100,
+  "pf": 1020,
+  "pt": 0
+ },
+ {
+  "id": "SAL-009",
+  "employeeId": "EMP-009",
+  "basic": 23000,
+  "hra": 9200,
+  "allowances": 13800,
+  "pf": 2760,
+  "pt": 200
+ },
+ {
+  "id": "SAL-010",
+  "employeeId": "EMP-010",
+  "basic": 19000,
+  "hra": 7600,
+  "allowances": 11400,
+  "pf": 2280,
+  "pt": 200
+ },
+ {
+  "id": "SAL-011",
+  "employeeId": "EMP-011",
+  "basic": 16000,
+  "hra": 6400,
+  "allowances": 9600,
+  "pf": 1920,
+  "pt": 200
+ },
+ {
+  "id": "SAL-012",
+  "employeeId": "EMP-012",
+  "basic": 13500,
+  "hra": 5400,
+  "allowances": 8100,
+  "pf": 1620,
+  "pt": 0
+ },
+ {
+  "id": "SAL-013",
+  "employeeId": "EMP-013",
+  "basic": 17000,
+  "hra": 6800,
+  "allowances": 10200,
+  "pf": 2040,
+  "pt": 200
+ },
+ {
+  "id": "SAL-014",
+  "employeeId": "EMP-014",
+  "basic": 24000,
+  "hra": 9600,
+  "allowances": 14400,
+  "pf": 2880,
+  "pt": 200
+ },
+ {
+  "id": "SAL-015",
+  "employeeId": "EMP-015",
+  "basic": 75000,
+  "hra": 30000,
+  "allowances": 45000,
+  "pf": 9000,
+  "pt": 200
+ }
+]

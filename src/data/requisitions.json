@@ -1,0 +1,32 @@
+[
+ {
+  "id": "PR-001",
+  "date": "2026-11-20",
+  "materialId": "MAT-005",
+  "qty": 100,
+  "requestedById": "EMP-001",
+  "priority": "High",
+  "status": "Approved",
+  "notes": "IBA stock below minimum"
+ },
+ {
+  "id": "PR-002",
+  "date": "2026-12-02",
+  "materialId": "MAT-020",
+  "qty": 40,
+  "requestedById": "EMP-006",
+  "priority": "Medium",
+  "status": "Pending",
+  "notes": "Vermiculite for secondary hardening mix"
+ },
+ {
+  "id": "PR-003",
+  "date": "2026-12-08",
+  "materialId": "MAT-016",
+  "qty": 1500,
+  "requestedById": "EMP-007",
+  "priority": "Medium",
+  "status": "Pending",
+  "notes": ""
+ }
+]

@@ -1,0 +1,32 @@
+[
+ {
+  "id": "PRD-001",
+  "name": "G9 Grand Naine Banana Tissue Culture Plantlet",
+  "variety": "G9 Grand Naine",
+  "category": "Tissue Culture Plantlet",
+  "unit": "Nos",
+  "price": 16,
+  "description": "Virus-indexed, secondary hardened G9 Grand Naine banana tissue culture plantlet, 6–7 inch height.",
+  "status": "Active"
+ },
+ {
+  "id": "PRD-002",
+  "name": "G9 Grand Naine Primary Hardened Plantlet",
+  "variety": "G9 Grand Naine",
+  "category": "Primary Hardened",
+  "unit": "Nos",
+  "price": 9,
+  "description": "Primary hardened plantlet, tray supply for nurseries.",
+  "status": "Active"
+ },
+ {
+  "id": "PRD-003",
+  "name": "Grand Naine Rooted Plantlet (Lab)",
+  "variety": "Grand Naine",
+  "category": "Rooted Plantlet",
+  "unit": "Nos",
+  "price": 6,
+  "description": "Rooted plantlet ex-lab, for licensed hardening nurseries.",
+  "status": "Inactive"
+ }
+]

@@ -1,0 +1,98 @@
+[
+ {
+  "id": "SUP-001",
+  "name": "Sahyadri Lab Chemicals Pvt. Ltd.",
+  "contactPerson": "Mr. Phadke",
+  "mobile": "7742778306",
+  "email": "sales@sahyadri.example",
+  "address": "Pune, Maharashtra",
+  "gst": "27SAMPL1000A1Z3",
+  "category": "Laboratory Chemicals",
+  "paymentTerms": "Net 30",
+  "status": "Active"
+ },
+ {
+  "id": "SUP-002",
+  "name": "Deccan Agro Media Traders",
+  "contactPerson": "Ms. Naik",
+  "mobile": "9770419759",
+  "email": "sales@deccan.example",
+  "address": "Sangli, Maharashtra",
+  "gst": "27SAMPL1037A1Z4",
+  "category": "Growing Media",
+  "paymentTerms": "Advance",
+  "status": "Active"
+ },
+ {
+  "id": "SUP-003",
+  "name": "Kolhapur Glass & Scientific",
+  "contactPerson": "Mr. Rane",
+  "mobile": "9990996502",
+  "email": "sales@kolhapur.example",
+  "address": "Kolhapur, Maharashtra",
+  "gst": "27SAMPL1074A1Z5",
+  "category": "Glassware & Equipment",
+  "paymentTerms": "Net 45",
+  "status": "Active"
+ },
+ {
+  "id": "SUP-004",
+  "name": "Maharashtra Plastic Trays",
+  "contactPerson": "Mr. Deshmukh",
+  "mobile": "9559036804",
+  "email": "sales@maharashtra.example",
+  "address": "Satara, Maharashtra",
+  "gst": "27SAMPL1111A1Z6",
+  "category": "Trays & Pots",
+  "paymentTerms": "Advance",
+  "status": "Active"
+ },
+ {
+  "id": "SUP-005",
+  "name": "PhytoGrow Biosciences",
+  "contactPerson": "Mr. Phadke",
+  "mobile": "9718966360",
+  "email": "sales@phytogrow.example",
+  "address": "Pune, Maharashtra",
+  "gst": "27SAMPL1148A1Z7",
+  "category": "Culture Media",
+  "paymentTerms": "Net 30",
+  "status": "Active"
+ },
+ {
+  "id": "SUP-006",
+  "name": "Krishna Packaging Industries",
+  "contactPerson": "Mrs. Kulkarni",
+  "mobile": "8890475059",
+  "email": "sales@krishna.example",
+  "address": "Ichalkaranji, Maharashtra",
+  "gst": "27SAMPL1185A1Z8",
+  "category": "Packaging Materials",
+  "paymentTerms": "Net 45",
+  "status": "Active"
+ },
+ {
+  "id": "SUP-007",
+  "name": "GreenLeaf Fertilizers",
+  "contactPerson": "Mr. Phadke",
+  "mobile": "9057305009",
+  "email": "sales@greenleaf.example",
+  "address": "Karad, Maharashtra",
+  "gst": "27SAMPL1222A1Z9",
+  "category": "Fertilizers",
+  "paymentTerms": "Net 45",
+  "status": "Active"
+ },
+ {
+  "id": "SUP-008",
+  "name": "Western Lab Consumables",
+  "contactPerson": "Mr. Rane",
+  "mobile": "9959687066",
+  "email": "sales@western.example",
+  "address": "Mumbai, Maharashtra",
+  "gst": "27SAMPL1259A1Z10",
+  "category": "Consumables",
+  "paymentTerms": "Net 15",
+  "status": "Active"
+ }
+]

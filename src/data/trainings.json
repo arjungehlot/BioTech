@@ -1,0 +1,68 @@
+[
+ {
+  "id": "TRN-001",
+  "title": "Aseptic Technique Refresher",
+  "employeeId": "EMP-003",
+  "date": "2026-09-01",
+  "trainer": "Dr. Sunita Patil",
+  "hours": 6,
+  "result": "Passed",
+  "status": "Completed",
+  "notes": ""
+ },
+ {
+  "id": "TRN-002",
+  "title": "Aseptic Technique Refresher",
+  "employeeId": "EMP-004",
+  "date": "2026-09-16",
+  "trainer": "Dr. Sunita Patil",
+  "hours": 2,
+  "result": "Passed",
+  "status": "Completed",
+  "notes": ""
+ },
+ {
+  "id": "TRN-003",
+  "title": "Fire & Lab Safety",
+  "employeeId": "EMP-007",
+  "date": "2026-10-01",
+  "trainer": "Dr. Sunita Patil",
+  "hours": 6,
+  "result": "Passed",
+  "status": "Completed",
+  "notes": ""
+ },
+ {
+  "id": "TRN-004",
+  "title": "SOP Awareness – QC Release",
+  "employeeId": "EMP-008",
+  "date": "2026-10-16",
+  "trainer": "Dr. Sunita Patil",
+  "hours": 4,
+  "result": "Passed",
+  "status": "Completed",
+  "notes": ""
+ },
+ {
+  "id": "TRN-005",
+  "title": "Hardening Best Practices",
+  "employeeId": "EMP-009",
+  "date": "2026-10-31",
+  "trainer": "Dr. Sunita Patil",
+  "hours": 6,
+  "result": "Passed",
+  "status": "Completed",
+  "notes": ""
+ },
+ {
+  "id": "TRN-006",
+  "title": "SOP Awareness – QC Release",
+  "employeeId": "EMP-005",
+  "date": "2026-11-15",
+  "trainer": "Dr. Sunita Patil",
+  "hours": 6,
+  "result": "Passed",
+  "status": "Completed",
+  "notes": ""
+ }
+]

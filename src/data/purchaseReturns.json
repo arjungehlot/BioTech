@@ -1,0 +1,11 @@
+[
+ {
+  "id": "PRT-001",
+  "date": "2026-10-12",
+  "supplierId": "SUP-003",
+  "materialId": "MAT-010",
+  "qty": 120,
+  "reason": "Breakage in transit",
+  "status": "Completed"
+ }
+]

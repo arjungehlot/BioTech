@@ -1,0 +1,182 @@
+[
+ {
+  "id": "LOG-0001",
+  "ts": "2026-12-11T03:30:00.000Z",
+  "user": "Rajendra Ghatge",
+  "action": "Created",
+  "entity": "productionBatches",
+  "recordId": "RB-G9-2026-007",
+  "summary": "Batch registered (sample)"
+ },
+ {
+  "id": "LOG-0002",
+  "ts": "2026-12-10T22:00:00.000Z",
+  "user": "Rajendra Ghatge",
+  "action": "Created",
+  "entity": "salesOrders",
+  "recordId": "SO-2026-015",
+  "summary": "Draft order created (sample)"
+ },
+ {
+  "id": "LOG-0003",
+  "ts": "2026-12-10T16:30:00.000Z",
+  "user": "Rajendra Ghatge",
+  "action": "Updated",
+  "entity": "qcInspections",
+  "recordId": "QC-002",
+  "summary": "Released batch stock (sample)"
+ },
+ {
+  "id": "LOG-0004",
+  "ts": "2026-12-10T11:00:00.000Z",
+  "user": "Rajendra Ghatge",
+  "action": "Created",
+  "entity": "goodsReceipts",
+  "recordId": "GRN-007",
+  "summary": "GRN created (sample)"
+ },
+ {
+  "id": "LOG-0005",
+  "ts": "2026-12-10T05:30:00.000Z",
+  "user": "Rajendra Ghatge",
+  "action": "Created",
+  "entity": "farmerTickets",
+  "recordId": "TKT-009",
+  "summary": "Ticket registered (sample)"
+ },
+ {
+  "id": "LOG-0006",
+  "ts": "2026-12-10T00:00:00.000Z",
+  "user": "Rajendra Ghatge",
+  "action": "Updated",
+  "entity": "rootingRecords",
+  "recordId": "ROT-005",
+  "summary": "Rooting completed (sample)"
+ },
+ {
+  "id": "LOG-0007",
+  "ts": "2026-12-09T18:30:00.000Z",
+  "user": "Rajendra Ghatge",
+  "action": "Created",
+  "entity": "productionBatches",
+  "recordId": "RB-G9-2026-007",
+  "summary": "Batch registered (sample)"
+ },
+ {
+  "id": "LOG-0008",
+  "ts": "2026-12-09T13:00:00.000Z",
+  "user": "Rajendra Ghatge",
+  "action": "Created",
+  "entity": "salesOrders",
+  "recordId": "SO-2026-015",
+  "summary": "Draft order created (sample)"
+ },
+ {
+  "id": "LOG-0009",
+  "ts": "2026-12-09T07:30:00.000Z",
+  "user": "Rajendra Ghatge",
+  "action": "Updated",
+  "entity": "qcInspections",
+  "recordId": "QC-002",
+  "summary": "Released batch stock (sample)"
+ },
+ {
+  "id": "LOG-0010",
+  "ts": "2026-12-09T02:00:00.000Z",
+  "user": "Rajendra Ghatge",
+  "action": "Created",
+  "entity": "goodsReceipts",
+  "recordId": "GRN-007",
+  "summary": "GRN created (sample)"
+ },
+ {
+  "id": "LOG-0011",
+  "ts": "2026-12-08T20:30:00.000Z",
+  "user": "Rajendra Ghatge",
+  "action": "Created",
+  "entity": "farmerTickets",
+  "recordId": "TKT-009",
+  "summary": "Ticket registered (sample)"
+ },
+ {
+  "id": "LOG-0012",
+  "ts": "2026-12-08T15:00:00.000Z",
+  "user": "Rajendra Ghatge",
+  "action": "Updated",
+  "entity": "rootingRecords",
+  "recordId": "ROT-005",
+  "summary": "Rooting completed (sample)"
+ },
+ {
+  "id": "LOG-0013",
+  "ts": "2026-12-08T09:30:00.000Z",
+  "user": "Rajendra Ghatge",
+  "action": "Created",
+  "entity": "productionBatches",
+  "recordId": "RB-G9-2026-007",
+  "summary": "Batch registered (sample)"
+ },
+ {
+  "id": "LOG-0014",
+  "ts": "2026-12-08T04:00:00.000Z",
+  "user": "Rajendra Ghatge",
+  "action": "Created",
+  "entity": "salesOrders",
+  "recordId": "SO-2026-015",
+  "summary": "Draft order created (sample)"
+ },
+ {
+  "id": "LOG-0015",
+  "ts": "2026-12-07T22:30:00.000Z",
+  "user": "Rajendra Ghatge",
+  "action": "Updated",
+  "entity": "qcInspections",
+  "recordId": "QC-002",
+  "summary": "Released batch stock (sample)"
+ },
+ {
+  "id": "LOG-0016",
+  "ts": "2026-12-07T17:00:00.000Z",
+  "user": "Rajendra Ghatge",
+  "action": "Created",
+  "entity": "goodsReceipts",
+  "recordId": "GRN-007",
+  "summary": "GRN created (sample)"
+ },
+ {
+  "id": "LOG-0017",
+  "ts": "2026-12-07T11:30:00.000Z",
+  "user": "Rajendra Ghatge",
+  "action": "Created",
+  "entity": "farmerTickets",
+  "recordId": "TKT-009",
+  "summary": "Ticket registered (sample)"
+ },
+ {
+  "id": "LOG-0018",
+  "ts": "2026-12-07T06:00:00.000Z",
+  "user": "Rajendra Ghatge",
+  "action": "Updated",
+  "entity": "rootingRecords",
+  "recordId": "ROT-005",
+  "summary": "Rooting completed (sample)"
+ },
+ {
+  "id": "LOG-0019",
+  "ts": "2026-12-07T00:30:00.000Z",
+  "user": "Rajendra Ghatge",
+  "action": "Created",
+  "entity": "productionBatches",
+  "recordId": "RB-G9-2026-007",
+  "summary": "Batch registered (sample)"
+ },
+ {
+  "id": "LOG-0020",
+  "ts": "2026-12-06T19:00:00.000Z",
+  "user": "Rajendra Ghatge",
+  "action": "Created",
+  "entity": "salesOrders",
+  "recordId": "SO-2026-015",
+  "summary": "Draft order created (sample)"
+ }
+]

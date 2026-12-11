@@ -1,0 +1,110 @@
+[
+ {
+  "id": "PKL-001",
+  "date": "2026-10-17",
+  "orderId": "SO-2026-001",
+  "trays": 41,
+  "cartons": 8,
+  "packedById": "EMP-012",
+  "remarks": "Packed with moisture retention film"
+ },
+ {
+  "id": "PKL-002",
+  "date": "2026-10-21",
+  "orderId": "SO-2026-002",
+  "trays": 31,
+  "cartons": 6,
+  "packedById": "EMP-012",
+  "remarks": "Packed with moisture retention film"
+ },
+ {
+  "id": "PKL-003",
+  "date": "2026-10-28",
+  "orderId": "SO-2026-003",
+  "trays": 21,
+  "cartons": 4,
+  "packedById": "EMP-012",
+  "remarks": "Packed with moisture retention film"
+ },
+ {
+  "id": "PKL-004",
+  "date": "2026-11-05",
+  "orderId": "SO-2026-004",
+  "trays": 52,
+  "cartons": 10,
+  "packedById": "EMP-012",
+  "remarks": "Packed with moisture retention film"
+ },
+ {
+  "id": "PKL-005",
+  "date": "2026-11-15",
+  "orderId": "SO-2026-005",
+  "trays": 16,
+  "cartons": 3,
+  "packedById": "EMP-012",
+  "remarks": "Packed with moisture retention film"
+ },
+ {
+  "id": "PKL-006",
+  "date": "2026-11-21",
+  "orderId": "SO-2026-006",
+  "trays": 41,
+  "cartons": 8,
+  "packedById": "EMP-012",
+  "remarks": "Packed with moisture retention film"
+ },
+ {
+  "id": "PKL-007",
+  "date": "2026-11-25",
+  "orderId": "SO-2026-007",
+  "trays": 8,
+  "cartons": 2,
+  "packedById": "EMP-012",
+  "remarks": "Packed with moisture retention film"
+ },
+ {
+  "id": "PKL-008",
+  "date": "2026-11-29",
+  "orderId": "SO-2026-008",
+  "trays": 8,
+  "cartons": 2,
+  "packedById": "EMP-012",
+  "remarks": "Packed with moisture retention film"
+ },
+ {
+  "id": "PKL-009",
+  "date": "2026-12-03",
+  "orderId": "SO-2026-009",
+  "trays": 11,
+  "cartons": 2,
+  "packedById": "EMP-012",
+  "remarks": ""
+ },
+ {
+  "id": "PKL-010",
+  "date": "2026-12-05",
+  "orderId": "SO-2026-010",
+  "trays": 41,
+  "cartons": 8,
+  "packedById": "EMP-012",
+  "remarks": ""
+ },
+ {
+  "id": "PKL-011",
+  "date": "2026-11-02",
+  "orderId": "SO-2026-017",
+  "trays": 41,
+  "cartons": 8,
+  "packedById": "EMP-012",
+  "remarks": "Packed with moisture retention film"
+ },
+ {
+  "id": "PKL-012",
+  "date": "2026-12-03",
+  "orderId": "SO-2026-018",
+  "trays": 16,
+  "cartons": 3,
+  "packedById": "EMP-012",
+  "remarks": "Packed with moisture retention film"
+ }
+]

@@ -1,0 +1,32 @@
+[
+ {
+  "id": "SQ-001",
+  "date": "2026-11-22",
+  "supplierId": "SUP-001",
+  "materialId": "MAT-005",
+  "qty": 100,
+  "rate": 25,
+  "validUntil": "2026-12-31",
+  "status": "Received"
+ },
+ {
+  "id": "SQ-002",
+  "date": "2026-11-23",
+  "supplierId": "SUP-005",
+  "materialId": "MAT-005",
+  "qty": 100,
+  "rate": 27,
+  "validUntil": "2026-12-20",
+  "status": "Received"
+ },
+ {
+  "id": "SQ-003",
+  "date": "2026-12-03",
+  "supplierId": "SUP-002",
+  "materialId": "MAT-020",
+  "qty": 40,
+  "rate": 505,
+  "validUntil": "2027-01-05",
+  "status": "Pending"
+ }
+]

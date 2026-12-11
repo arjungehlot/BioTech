@@ -1,0 +1,30 @@
+[
+ {
+  "id": "APR-001",
+  "module": "Purchase Order",
+  "minAmount": 0,
+  "approverRoleId": "ROLE-002",
+  "status": "Active"
+ },
+ {
+  "id": "APR-002",
+  "module": "QC Batch Release",
+  "minAmount": 0,
+  "approverRoleId": "ROLE-006",
+  "status": "Active"
+ },
+ {
+  "id": "APR-003",
+  "module": "Leave",
+  "minAmount": 0,
+  "approverRoleId": "ROLE-011",
+  "status": "Active"
+ },
+ {
+  "id": "APR-004",
+  "module": "Expense",
+  "minAmount": 25000,
+  "approverRoleId": "ROLE-002",
+  "status": "Active"
+ }
+]

@@ -1,0 +1,74 @@
+[
+ {
+  "id": "NCS-001",
+  "area": "Facility & infrastructure",
+  "criterion": "To be configured from the current official NCS-TCP guidelines",
+  "evidence": "",
+  "verifiedBy": "",
+  "verifiedDate": "",
+  "status": "Not Verified"
+ },
+ {
+  "id": "NCS-002",
+  "area": "Mother plant source & identity records",
+  "criterion": "To be configured from the current official NCS-TCP guidelines",
+  "evidence": "",
+  "verifiedBy": "",
+  "verifiedDate": "",
+  "status": "Not Verified"
+ },
+ {
+  "id": "NCS-003",
+  "area": "Virus indexing / disease testing records",
+  "criterion": "To be configured from the current official NCS-TCP guidelines",
+  "evidence": "",
+  "verifiedBy": "",
+  "verifiedDate": "",
+  "status": "Not Verified"
+ },
+ {
+  "id": "NCS-004",
+  "area": "Laboratory hygiene & aseptic practices",
+  "criterion": "To be configured from the current official NCS-TCP guidelines",
+  "evidence": "",
+  "verifiedBy": "",
+  "verifiedDate": "",
+  "status": "Not Verified"
+ },
+ {
+  "id": "NCS-005",
+  "area": "Hardening facility conditions",
+  "criterion": "To be configured from the current official NCS-TCP guidelines",
+  "evidence": "",
+  "verifiedBy": "",
+  "verifiedDate": "",
+  "status": "Not Verified"
+ },
+ {
+  "id": "NCS-006",
+  "area": "Batch traceability records",
+  "criterion": "To be configured from the current official NCS-TCP guidelines",
+  "evidence": "",
+  "verifiedBy": "",
+  "verifiedDate": "",
+  "status": "Not Verified"
+ },
+ {
+  "id": "NCS-007",
+  "area": "Staff qualification & training",
+  "criterion": "To be configured from the current official NCS-TCP guidelines",
+  "evidence": "",
+  "verifiedBy": "",
+  "verifiedDate": "",
+  "status": "Not Verified"
+ },
+ {
+  "id": "NCS-008",
+  "area": "Plant quality standards & labelling",
+  "criterion": "To be configured from the current official NCS-TCP guidelines",
+  "evidence": "",
+  "verifiedBy": "",
+  "verifiedDate": "",
+  "status": "Not Verified"
+ }
+]

@@ -1,0 +1,434 @@
+[
+ {
+  "id": "LOT-001",
+  "materialId": "MAT-001",
+  "lotNo": "L2600A",
+  "receivedDate": "2026-09-25",
+  "expiryDate": "2028-06-10",
+  "qty": 2.7,
+  "locationId": "LOC-005"
+ },
+ {
+  "id": "LOT-002",
+  "materialId": "MAT-001",
+  "lotNo": "L2600B",
+  "receivedDate": "2026-11-15",
+  "expiryDate": "2028-04-03",
+  "qty": 1.8,
+  "locationId": "LOC-005"
+ },
+ {
+  "id": "LOT-003",
+  "materialId": "MAT-002",
+  "lotNo": "L2601A",
+  "receivedDate": "2026-07-03",
+  "expiryDate": "2028-01-24",
+  "qty": 37.2,
+  "locationId": "LOC-001"
+ },
+ {
+  "id": "LOT-004",
+  "materialId": "MAT-002",
+  "lotNo": "L2601B",
+  "receivedDate": "2026-11-02",
+  "expiryDate": "2028-07-06",
+  "qty": 24.8,
+  "locationId": "LOC-001"
+ },
+ {
+  "id": "LOT-005",
+  "materialId": "MAT-003",
+  "lotNo": "L2602A",
+  "receivedDate": "2026-07-07",
+  "expiryDate": "2027-10-03",
+  "qty": 6.6,
+  "locationId": "LOC-005"
+ },
+ {
+  "id": "LOT-006",
+  "materialId": "MAT-003",
+  "lotNo": "L2602B",
+  "receivedDate": "2026-12-01",
+  "expiryDate": "2028-03-30",
+  "qty": 4.4,
+  "locationId": "LOC-005"
+ },
+ {
+  "id": "LOT-007",
+  "materialId": "MAT-004",
+  "lotNo": "L2603A",
+  "receivedDate": "2026-08-22",
+  "expiryDate": "2026-12-25",
+  "qty": 48,
+  "locationId": "LOC-001"
+ },
+ {
+  "id": "LOT-008",
+  "materialId": "MAT-004",
+  "lotNo": "L2603B",
+  "receivedDate": "2026-11-02",
+  "expiryDate": "2028-09-26",
+  "qty": 32,
+  "locationId": "LOC-001"
+ },
+ {
+  "id": "LOT-009",
+  "materialId": "MAT-005",
+  "lotNo": "L2604A",
+  "receivedDate": "2026-10-05",
+  "expiryDate": "2027-08-07",
+  "qty": 13.2,
+  "locationId": "LOC-001"
+ },
+ {
+  "id": "LOT-010",
+  "materialId": "MAT-005",
+  "lotNo": "L2604B",
+  "receivedDate": "2026-10-25",
+  "expiryDate": "2028-06-20",
+  "qty": 8.8,
+  "locationId": "LOC-001"
+ },
+ {
+  "id": "LOT-011",
+  "materialId": "MAT-006",
+  "lotNo": "L2605A",
+  "receivedDate": "2026-07-01",
+  "expiryDate": "2027-08-05",
+  "qty": 4.2,
+  "locationId": "LOC-001"
+ },
+ {
+  "id": "LOT-012",
+  "materialId": "MAT-006",
+  "lotNo": "L2605B",
+  "receivedDate": "2026-11-05",
+  "expiryDate": "2028-09-23",
+  "qty": 2.8,
+  "locationId": "LOC-001"
+ },
+ {
+  "id": "LOT-013",
+  "materialId": "MAT-007",
+  "lotNo": "L2606A",
+  "receivedDate": "2026-08-10",
+  "expiryDate": "2028-07-24",
+  "qty": 16.8,
+  "locationId": "LOC-001"
+ },
+ {
+  "id": "LOT-014",
+  "materialId": "MAT-007",
+  "lotNo": "L2606B",
+  "receivedDate": "2026-10-27",
+  "expiryDate": "2028-05-05",
+  "qty": 11.2,
+  "locationId": "LOC-001"
+ },
+ {
+  "id": "LOT-015",
+  "materialId": "MAT-008",
+  "lotNo": "L2607A",
+  "receivedDate": "2026-08-05",
+  "expiryDate": "2027-06-10",
+  "qty": 33,
+  "locationId": "LOC-001"
+ },
+ {
+  "id": "LOT-016",
+  "materialId": "MAT-008",
+  "lotNo": "L2607B",
+  "receivedDate": "2026-10-29",
+  "expiryDate": "2027-10-16",
+  "qty": 22,
+  "locationId": "LOC-001"
+ },
+ {
+  "id": "LOT-017",
+  "materialId": "MAT-009",
+  "lotNo": "L2608A",
+  "receivedDate": "2026-08-27",
+  "expiryDate": "2027-10-18",
+  "qty": 180,
+  "locationId": "LOC-001"
+ },
+ {
+  "id": "LOT-018",
+  "materialId": "MAT-009",
+  "lotNo": "L2608B",
+  "receivedDate": "2026-11-26",
+  "expiryDate": "2028-05-20",
+  "qty": 120,
+  "locationId": "LOC-001"
+ },
+ {
+  "id": "LOT-019",
+  "materialId": "MAT-010",
+  "lotNo": "L2609A",
+  "receivedDate": "2026-09-15",
+  "expiryDate": "2027-09-10",
+  "qty": 3720,
+  "locationId": "LOC-003"
+ },
+ {
+  "id": "LOT-020",
+  "materialId": "MAT-010",
+  "lotNo": "L2609B",
+  "receivedDate": "2026-11-07",
+  "expiryDate": "2027-12-04",
+  "qty": 2480,
+  "locationId": "LOC-003"
+ },
+ {
+  "id": "LOT-021",
+  "materialId": "MAT-011",
+  "lotNo": "L2610A",
+  "receivedDate": "2026-06-07",
+  "expiryDate": "2026-12-26",
+  "qty": 900,
+  "locationId": "LOC-003"
+ },
+ {
+  "id": "LOT-022",
+  "materialId": "MAT-011",
+  "lotNo": "L2610B",
+  "receivedDate": "2026-11-09",
+  "expiryDate": "2027-11-09",
+  "qty": 600,
+  "locationId": "LOC-003"
+ },
+ {
+  "id": "LOT-023",
+  "materialId": "MAT-012",
+  "lotNo": "L2611A",
+  "receivedDate": "2026-09-05",
+  "expiryDate": "2027-11-01",
+  "qty": 240,
+  "locationId": "LOC-003"
+ },
+ {
+  "id": "LOT-024",
+  "materialId": "MAT-012",
+  "lotNo": "L2611B",
+  "receivedDate": "2026-11-21",
+  "expiryDate": "2028-10-16",
+  "qty": 160,
+  "locationId": "LOC-003"
+ },
+ {
+  "id": "LOT-025",
+  "materialId": "MAT-013",
+  "lotNo": "L2612A",
+  "receivedDate": "2026-08-10",
+  "expiryDate": "2028-03-25",
+  "qty": 8.4,
+  "locationId": "LOC-009"
+ },
+ {
+  "id": "LOT-026",
+  "materialId": "MAT-013",
+  "lotNo": "L2612B",
+  "receivedDate": "2026-10-31",
+  "expiryDate": "2028-08-02",
+  "qty": 5.6,
+  "locationId": "LOC-009"
+ },
+ {
+  "id": "LOT-027",
+  "materialId": "MAT-014",
+  "lotNo": "L2613A",
+  "receivedDate": "2026-06-14",
+  "expiryDate": "2028-06-29",
+  "qty": 10.8,
+  "locationId": "LOC-003"
+ },
+ {
+  "id": "LOT-028",
+  "materialId": "MAT-014",
+  "lotNo": "L2613B",
+  "receivedDate": "2026-11-30",
+  "expiryDate": "2027-11-10",
+  "qty": 7.2,
+  "locationId": "LOC-003"
+ },
+ {
+  "id": "LOT-029",
+  "materialId": "MAT-015",
+  "lotNo": "L2614A",
+  "receivedDate": "2026-06-03",
+  "expiryDate": "2027-07-31",
+  "qty": 24,
+  "locationId": "LOC-009"
+ },
+ {
+  "id": "LOT-030",
+  "materialId": "MAT-015",
+  "lotNo": "L2614B",
+  "receivedDate": "2026-11-14",
+  "expiryDate": "2028-04-21",
+  "qty": 16,
+  "locationId": "LOC-009"
+ },
+ {
+  "id": "LOT-031",
+  "materialId": "MAT-016",
+  "lotNo": "L2615A",
+  "receivedDate": "2026-07-15",
+  "expiryDate": "2027-09-11",
+  "qty": 1920,
+  "locationId": "LOC-009"
+ },
+ {
+  "id": "LOT-032",
+  "materialId": "MAT-016",
+  "lotNo": "L2615B",
+  "receivedDate": "2026-11-07",
+  "expiryDate": "2028-06-30",
+  "qty": 1280,
+  "locationId": "LOC-009"
+ },
+ {
+  "id": "LOT-033",
+  "materialId": "MAT-017",
+  "lotNo": "L2616A",
+  "receivedDate": "2026-09-23",
+  "expiryDate": "2028-01-28",
+  "qty": 27000,
+  "locationId": "LOC-009"
+ },
+ {
+  "id": "LOT-034",
+  "materialId": "MAT-017",
+  "lotNo": "L2616B",
+  "receivedDate": "2026-11-01",
+  "expiryDate": "2028-05-29",
+  "qty": 18000,
+  "locationId": "LOC-009"
+ },
+ {
+  "id": "LOT-035",
+  "materialId": "MAT-018",
+  "lotNo": "L2617A",
+  "receivedDate": "2026-06-06",
+  "expiryDate": "2026-12-31",
+  "qty": 252,
+  "locationId": "LOC-009"
+ },
+ {
+  "id": "LOT-036",
+  "materialId": "MAT-018",
+  "lotNo": "L2617B",
+  "receivedDate": "2026-11-13",
+  "expiryDate": "2027-12-06",
+  "qty": 168,
+  "locationId": "LOC-009"
+ },
+ {
+  "id": "LOT-037",
+  "materialId": "MAT-019",
+  "lotNo": "L2618A",
+  "receivedDate": "2026-09-04",
+  "expiryDate": "2027-08-20",
+  "qty": 21,
+  "locationId": "LOC-009"
+ },
+ {
+  "id": "LOT-038",
+  "materialId": "MAT-019",
+  "lotNo": "L2618B",
+  "receivedDate": "2026-10-24",
+  "expiryDate": "2028-03-18",
+  "qty": 14,
+  "locationId": "LOC-009"
+ },
+ {
+  "id": "LOT-039",
+  "materialId": "MAT-020",
+  "lotNo": "L2619A",
+  "receivedDate": "2026-05-30",
+  "expiryDate": "2027-07-07",
+  "qty": 8.4,
+  "locationId": "LOC-009"
+ },
+ {
+  "id": "LOT-040",
+  "materialId": "MAT-020",
+  "lotNo": "L2619B",
+  "receivedDate": "2026-11-18",
+  "expiryDate": "2028-09-26",
+  "qty": 5.6,
+  "locationId": "LOC-009"
+ },
+ {
+  "id": "LOT-041",
+  "materialId": "MAT-021",
+  "lotNo": "L2620A",
+  "receivedDate": "2026-10-03",
+  "expiryDate": "2027-04-29",
+  "qty": 54,
+  "locationId": "LOC-009"
+ },
+ {
+  "id": "LOT-042",
+  "materialId": "MAT-021",
+  "lotNo": "L2620B",
+  "receivedDate": "2026-11-10",
+  "expiryDate": "2027-10-09",
+  "qty": 36,
+  "locationId": "LOC-009"
+ },
+ {
+  "id": "LOT-043",
+  "materialId": "MAT-022",
+  "lotNo": "L2621A",
+  "receivedDate": "2026-08-03",
+  "expiryDate": "2028-01-24",
+  "qty": 4.8,
+  "locationId": "LOC-009"
+ },
+ {
+  "id": "LOT-044",
+  "materialId": "MAT-022",
+  "lotNo": "L2621B",
+  "receivedDate": "2026-10-28",
+  "expiryDate": "2028-10-20",
+  "qty": 3.2,
+  "locationId": "LOC-009"
+ },
+ {
+  "id": "LOT-045",
+  "materialId": "MAT-023",
+  "lotNo": "L2622A",
+  "receivedDate": "2026-07-09",
+  "expiryDate": "2028-01-23",
+  "qty": 1260,
+  "locationId": "LOC-011"
+ },
+ {
+  "id": "LOT-046",
+  "materialId": "MAT-023",
+  "lotNo": "L2622B",
+  "receivedDate": "2026-11-08",
+  "expiryDate": "2028-01-25",
+  "qty": 840,
+  "locationId": "LOC-011"
+ },
+ {
+  "id": "LOT-047",
+  "materialId": "MAT-024",
+  "lotNo": "L2623A",
+  "receivedDate": "2026-07-26",
+  "expiryDate": "2027-06-05",
+  "qty": 15.6,
+  "locationId": "LOC-011"
+ },
+ {
+  "id": "LOT-048",
+  "materialId": "MAT-024",
+  "lotNo": "L2623B",
+  "receivedDate": "2026-11-08",
+  "expiryDate": "2028-05-28",
+  "qty": 10.4,
+  "locationId": "LOC-011"
+ }
+]

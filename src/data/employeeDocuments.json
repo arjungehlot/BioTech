@@ -1,0 +1,29 @@
+[
+ {
+  "id": "DOC-001",
+  "employeeId": "EMP-001",
+  "docType": "Appointment Letter",
+  "docNo": "APT/2021/01",
+  "issueDate": "2021-06-01",
+  "expiryDate": "",
+  "status": "Valid"
+ },
+ {
+  "id": "DOC-002",
+  "employeeId": "EMP-009",
+  "docType": "Training Certificate – Plant Tissue Culture",
+  "docNo": "TC-2024-88",
+  "issueDate": "2024-03-10",
+  "expiryDate": "2027-03-09",
+  "status": "Valid"
+ },
+ {
+  "id": "DOC-003",
+  "employeeId": "EMP-012",
+  "docType": "Driving Licence",
+  "docNo": "MH09 2019 0045123",
+  "issueDate": "2019-05-01",
+  "expiryDate": "2026-12-30",
+  "status": "Expiring"
+ }
+]

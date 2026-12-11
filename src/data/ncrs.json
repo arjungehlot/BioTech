@@ -1,0 +1,22 @@
+[
+ {
+  "id": "NCR-001",
+  "batchId": "RB-G9-2026-002",
+  "date": "2026-11-10",
+  "description": "Higher than expected stunted plantlets observed in secondary hardening bed B-21.",
+  "severity": "Minor",
+  "raisedById": "EMP-009",
+  "rootCause": "Uneven fertigation at the bed tail end",
+  "status": "Open"
+ },
+ {
+  "id": "NCR-002",
+  "batchId": "RB-G9-2026-001",
+  "date": "2026-08-30",
+  "description": "Fungal leaf spot in nursery N-1.",
+  "severity": "Major",
+  "raisedById": "EMP-009",
+  "rootCause": "Excess humidity, delayed fungicide spray",
+  "status": "Closed"
+ }
+]

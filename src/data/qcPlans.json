@@ -1,0 +1,29 @@
+[
+ {
+  "id": "QCP-001",
+  "name": "Final Plantlet Inspection",
+  "stage": "Secondary Hardening",
+  "parameters": "Height, leaf count, pseudo-stem girth, root health, uniformity, off-types",
+  "frequency": "Every batch",
+  "acceptanceCriteria": "Min 15 cm height, ≥5 leaves, off-type < 0.5%",
+  "status": "Active"
+ },
+ {
+  "id": "QCP-002",
+  "name": "Rooting Stage Check",
+  "stage": "Rooting",
+  "parameters": "Root number, root length, contamination",
+  "frequency": "Every rooting lot",
+  "acceptanceCriteria": "≥4 roots, contamination < 2%",
+  "status": "Active"
+ },
+ {
+  "id": "QCP-003",
+  "name": "Mother Plant Verification",
+  "stage": "Mother Plant",
+  "parameters": "Variety identity, symptoms, virus indexing",
+  "frequency": "Before selection",
+  "acceptanceCriteria": "Virus negative, true to type",
+  "status": "Active"
+ }
+]

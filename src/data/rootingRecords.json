@@ -1,0 +1,72 @@
+[
+ {
+  "id": "ROT-001",
+  "batchId": "RB-G9-2026-001",
+  "transferDate": "2026-06-12",
+  "cultureQty": 37362,
+  "rootedQty": 32879,
+  "successRate": 88,
+  "operatorId": "EMP-003",
+  "mediaRef": "MS-ROOT-1",
+  "rootObservations": "Healthy white roots, 4–6 per plantlet.",
+  "rejectedQty": 4483,
+  "readyQty": 32221,
+  "completionDate": "2026-07-10"
+ },
+ {
+  "id": "ROT-002",
+  "batchId": "RB-G9-2026-002",
+  "transferDate": "2026-07-12",
+  "cultureQty": 40375,
+  "rootedQty": 35126,
+  "successRate": 87,
+  "operatorId": "EMP-003",
+  "mediaRef": "MS-ROOT-2",
+  "rootObservations": "Healthy white roots, 4–6 per plantlet.",
+  "rejectedQty": 5249,
+  "readyQty": 34423,
+  "completionDate": "2026-08-08"
+ },
+ {
+  "id": "ROT-003",
+  "batchId": "RB-G9-2026-003",
+  "transferDate": "2026-08-05",
+  "cultureQty": 32555,
+  "rootedQty": 27997,
+  "successRate": 86,
+  "operatorId": "EMP-003",
+  "mediaRef": "MS-ROOT-3",
+  "rootObservations": "Healthy white roots, 4–6 per plantlet.",
+  "rejectedQty": 4558,
+  "readyQty": 27437,
+  "completionDate": "2026-09-02"
+ },
+ {
+  "id": "ROT-004",
+  "batchId": "RB-G9-2026-004",
+  "transferDate": "2026-09-10",
+  "cultureQty": 37232,
+  "rootedQty": 32764,
+  "successRate": 88,
+  "operatorId": "EMP-003",
+  "mediaRef": "MS-ROOT-4",
+  "rootObservations": "Healthy white roots, 4–6 per plantlet.",
+  "rejectedQty": 4468,
+  "readyQty": 32109,
+  "completionDate": "2026-10-06"
+ },
+ {
+  "id": "ROT-005",
+  "batchId": "RB-G9-2026-005",
+  "transferDate": "2026-11-20",
+  "cultureQty": 31476,
+  "rootedQty": 28014,
+  "successRate": 89,
+  "operatorId": "EMP-003",
+  "mediaRef": "MS-ROOT-5",
+  "rootObservations": "Healthy white roots, 4–6 per plantlet.",
+  "rejectedQty": 3462,
+  "readyQty": 27454,
+  "completionDate": "2026-12-05"
+ }
+]

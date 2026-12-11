@@ -1,0 +1,93 @@
+[
+ {
+  "id": "INI-001",
+  "batchId": "RB-G9-2026-001",
+  "initiationDate": "2026-01-12",
+  "motherPlantId": "MP-001",
+  "explantQty": 300,
+  "operatorId": "EMP-004",
+  "mediaRef": "MS-INIT-1",
+  "protocolRef": "SOP-LAB-001",
+  "cultureQty": 282,
+  "contaminationStatus": "Low",
+  "observations": "Explants established; bud break observed within 10 days."
+ },
+ {
+  "id": "INI-002",
+  "batchId": "RB-G9-2026-002",
+  "initiationDate": "2026-02-10",
+  "motherPlantId": "MP-002",
+  "explantQty": 320,
+  "operatorId": "EMP-004",
+  "mediaRef": "MS-INIT-2",
+  "protocolRef": "SOP-LAB-001",
+  "cultureQty": 301,
+  "contaminationStatus": "Low",
+  "observations": "Explants established; bud break observed within 10 days."
+ },
+ {
+  "id": "INI-003",
+  "batchId": "RB-G9-2026-003",
+  "initiationDate": "2026-03-05",
+  "motherPlantId": "MP-001",
+  "explantQty": 280,
+  "operatorId": "EMP-004",
+  "mediaRef": "MS-INIT-3",
+  "protocolRef": "SOP-LAB-001",
+  "cultureQty": 263,
+  "contaminationStatus": "Low",
+  "observations": "Explants established; bud break observed within 10 days."
+ },
+ {
+  "id": "INI-004",
+  "batchId": "RB-G9-2026-004",
+  "initiationDate": "2026-04-10",
+  "motherPlantId": "MP-003",
+  "explantQty": 300,
+  "operatorId": "EMP-004",
+  "mediaRef": "MS-INIT-4",
+  "protocolRef": "SOP-LAB-001",
+  "cultureQty": 282,
+  "contaminationStatus": "Low",
+  "observations": "Explants established; bud break observed within 10 days."
+ },
+ {
+  "id": "INI-005",
+  "batchId": "RB-G9-2026-005",
+  "initiationDate": "2026-05-15",
+  "motherPlantId": "MP-004",
+  "explantQty": 260,
+  "operatorId": "EMP-004",
+  "mediaRef": "MS-INIT-5",
+  "protocolRef": "SOP-LAB-001",
+  "cultureQty": 244,
+  "contaminationStatus": "Low",
+  "observations": "Explants established; bud break observed within 10 days."
+ },
+ {
+  "id": "INI-006",
+  "batchId": "RB-G9-2026-006",
+  "initiationDate": "2026-08-03",
+  "motherPlantId": "MP-002",
+  "explantQty": 200,
+  "operatorId": "EMP-004",
+  "mediaRef": "MS-INIT-6",
+  "protocolRef": "SOP-LAB-001",
+  "cultureQty": 188,
+  "contaminationStatus": "Low",
+  "observations": "Explants established; bud break observed within 10 days."
+ },
+ {
+  "id": "INI-007",
+  "batchId": "RB-G9-2026-007",
+  "initiationDate": "2026-12-02",
+  "motherPlantId": "MP-005",
+  "explantQty": 240,
+  "operatorId": "EMP-004",
+  "mediaRef": "MS-INIT-7",
+  "protocolRef": "SOP-LAB-001",
+  "cultureQty": 226,
+  "contaminationStatus": "Low",
+  "observations": "Explants established; bud break observed within 10 days."
+ }
+]

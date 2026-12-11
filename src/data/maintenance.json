@@ -1,0 +1,68 @@
+[
+ {
+  "id": "MNT-001",
+  "equipment": "Autoclave 100 L",
+  "type": "Maintenance",
+  "locationId": "LOC-001",
+  "lastDate": "2026-09-20",
+  "nextDueDate": "2026-12-20",
+  "performedBy": "Vendor – Rane Services",
+  "status": "Scheduled",
+  "remarks": ""
+ },
+ {
+  "id": "MNT-002",
+  "equipment": "Laminar Air Flow Unit – 1",
+  "type": "Calibration",
+  "locationId": "LOC-002",
+  "lastDate": "2026-06-18",
+  "nextDueDate": "2026-12-18",
+  "performedBy": "NABL Calibration Lab",
+  "status": "Scheduled",
+  "remarks": ""
+ },
+ {
+  "id": "MNT-003",
+  "equipment": "pH Meter",
+  "type": "Calibration",
+  "locationId": "LOC-001",
+  "lastDate": "2026-10-01",
+  "nextDueDate": "2027-04-01",
+  "performedBy": "NABL Calibration Lab",
+  "status": "Scheduled",
+  "remarks": ""
+ },
+ {
+  "id": "MNT-004",
+  "equipment": "Weighing Balance (0.001 g)",
+  "type": "Calibration",
+  "locationId": "LOC-001",
+  "lastDate": "2026-06-25",
+  "nextDueDate": "2026-12-25",
+  "performedBy": "Vendor – Rane Services",
+  "status": "Scheduled",
+  "remarks": ""
+ },
+ {
+  "id": "MNT-005",
+  "equipment": "Greenhouse Fogging System GH-1",
+  "type": "Maintenance",
+  "locationId": "LOC-005",
+  "lastDate": "2026-11-20",
+  "nextDueDate": "2027-02-20",
+  "performedBy": "NABL Calibration Lab",
+  "status": "Scheduled",
+  "remarks": ""
+ },
+ {
+  "id": "MNT-006",
+  "equipment": "Growth Room AC Unit",
+  "type": "Maintenance",
+  "locationId": "LOC-003",
+  "lastDate": "2026-08-05",
+  "nextDueDate": "2026-12-05",
+  "performedBy": "Internal Maintenance",
+  "status": "Overdue",
+  "remarks": ""
+ }
+]

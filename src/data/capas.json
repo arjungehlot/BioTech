@@ -1,0 +1,20 @@
+[
+ {
+  "id": "CAPA-001",
+  "ncrId": "NCR-001",
+  "type": "Corrective",
+  "action": "Recalibrate fertigation drip lines and add flush valves.",
+  "ownerId": "EMP-006",
+  "dueDate": "2026-12-20",
+  "status": "In Progress"
+ },
+ {
+  "id": "CAPA-002",
+  "ncrId": "NCR-002",
+  "type": "Preventive",
+  "action": "Fortnightly prophylactic fungicide spray schedule introduced.",
+  "ownerId": "EMP-006",
+  "dueDate": "2026-09-15",
+  "status": "Completed"
+ }
+]

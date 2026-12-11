@@ -1,0 +1,32 @@
+[
+ {
+  "id": "LV-001",
+  "employeeId": "EMP-008",
+  "type": "Sick Leave",
+  "from": "2026-12-08",
+  "to": "2026-12-13",
+  "days": 6,
+  "reason": "Medical",
+  "status": "Approved"
+ },
+ {
+  "id": "LV-002",
+  "employeeId": "EMP-003",
+  "type": "Casual Leave",
+  "from": "2026-12-20",
+  "to": "2026-12-21",
+  "days": 2,
+  "reason": "Family function",
+  "status": "Pending"
+ },
+ {
+  "id": "LV-003",
+  "employeeId": "EMP-011",
+  "type": "Earned Leave",
+  "from": "2026-11-02",
+  "to": "2026-11-06",
+  "days": 5,
+  "reason": "Travel",
+  "status": "Approved"
+ }
+]

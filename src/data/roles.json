@@ -1,0 +1,633 @@
+[
+ {
+  "id": "ROLE-001",
+  "name": "Super Admin",
+  "description": "Super Admin role (demo permissions)",
+  "permissions": {
+   "overview": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "approve",
+    "export"
+   ],
+   "master": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "approve",
+    "export"
+   ],
+   "procurement": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "approve",
+    "export"
+   ],
+   "inventory": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "approve",
+    "export"
+   ],
+   "mother": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "approve",
+    "export"
+   ],
+   "lab": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "approve",
+    "export"
+   ],
+   "hardening": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "approve",
+    "export"
+   ],
+   "qc": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "approve",
+    "export"
+   ],
+   "batch": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "approve",
+    "export"
+   ],
+   "sales": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "approve",
+    "export"
+   ],
+   "dispatch": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "approve",
+    "export"
+   ],
+   "crm": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "approve",
+    "export"
+   ],
+   "hr": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "approve",
+    "export"
+   ],
+   "finance": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "approve",
+    "export"
+   ],
+   "compliance": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "approve",
+    "export"
+   ],
+   "reports": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "approve",
+    "export"
+   ],
+   "settings": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "approve",
+    "export"
+   ]
+  }
+ },
+ {
+  "id": "ROLE-002",
+  "name": "Management",
+  "description": "Management role (demo permissions)",
+  "permissions": {
+   "overview": [
+    "view",
+    "export",
+    "approve"
+   ],
+   "master": [
+    "view",
+    "export",
+    "approve"
+   ],
+   "procurement": [
+    "view",
+    "export",
+    "approve"
+   ],
+   "inventory": [
+    "view",
+    "export",
+    "approve"
+   ],
+   "mother": [
+    "view",
+    "export",
+    "approve"
+   ],
+   "lab": [
+    "view",
+    "export",
+    "approve"
+   ],
+   "hardening": [
+    "view",
+    "export",
+    "approve"
+   ],
+   "qc": [
+    "view",
+    "export",
+    "approve"
+   ],
+   "batch": [
+    "view",
+    "export",
+    "approve"
+   ],
+   "sales": [
+    "view",
+    "export",
+    "approve"
+   ],
+   "dispatch": [
+    "view",
+    "export",
+    "approve"
+   ],
+   "crm": [
+    "view",
+    "export",
+    "approve"
+   ],
+   "hr": [
+    "view",
+    "export",
+    "approve"
+   ],
+   "finance": [
+    "view",
+    "export",
+    "approve"
+   ],
+   "compliance": [
+    "view",
+    "export",
+    "approve"
+   ],
+   "reports": [
+    "view",
+    "export",
+    "approve"
+   ],
+   "settings": [
+    "view",
+    "export",
+    "approve"
+   ]
+  }
+ },
+ {
+  "id": "ROLE-003",
+  "name": "Lab Manager",
+  "description": "Lab Manager role (demo permissions)",
+  "permissions": {
+   "overview": [
+    "view"
+   ],
+   "master": [
+    "view"
+   ],
+   "procurement": [],
+   "inventory": [
+    "view",
+    "create",
+    "edit",
+    "export"
+   ],
+   "mother": [
+    "view",
+    "create",
+    "edit",
+    "export",
+    "approve"
+   ],
+   "lab": [
+    "view",
+    "create",
+    "edit",
+    "export",
+    "delete"
+   ],
+   "hardening": [
+    "view",
+    "export"
+   ],
+   "qc": [
+    "view"
+   ],
+   "batch": [
+    "view",
+    "create",
+    "edit",
+    "export"
+   ],
+   "sales": [],
+   "dispatch": [],
+   "crm": [],
+   "hr": [],
+   "finance": [],
+   "compliance": [],
+   "reports": [
+    "view",
+    "export"
+   ],
+   "settings": []
+  }
+ },
+ {
+  "id": "ROLE-004",
+  "name": "Lab Technician",
+  "description": "Lab Technician role (demo permissions)",
+  "permissions": {
+   "overview": [
+    "view"
+   ],
+   "master": [],
+   "procurement": [],
+   "inventory": [
+    "view"
+   ],
+   "mother": [
+    "view"
+   ],
+   "lab": [
+    "view",
+    "create",
+    "edit"
+   ],
+   "hardening": [
+    "view"
+   ],
+   "qc": [],
+   "batch": [
+    "view"
+   ],
+   "sales": [],
+   "dispatch": [],
+   "crm": [],
+   "hr": [],
+   "finance": [],
+   "compliance": [],
+   "reports": [],
+   "settings": []
+  }
+ },
+ {
+  "id": "ROLE-005",
+  "name": "Nursery Manager",
+  "description": "Nursery Manager role (demo permissions)",
+  "permissions": {
+   "overview": [
+    "view"
+   ],
+   "master": [],
+   "procurement": [],
+   "inventory": [
+    "view",
+    "create"
+   ],
+   "mother": [],
+   "lab": [
+    "view"
+   ],
+   "hardening": [
+    "view",
+    "create",
+    "edit",
+    "export",
+    "delete"
+   ],
+   "qc": [
+    "view"
+   ],
+   "batch": [
+    "view",
+    "edit"
+   ],
+   "sales": [],
+   "dispatch": [],
+   "crm": [],
+   "hr": [],
+   "finance": [],
+   "compliance": [],
+   "reports": [
+    "view",
+    "export"
+   ],
+   "settings": []
+  }
+ },
+ {
+  "id": "ROLE-006",
+  "name": "QC Officer",
+  "description": "QC Officer role (demo permissions)",
+  "permissions": {
+   "overview": [
+    "view"
+   ],
+   "master": [],
+   "procurement": [],
+   "inventory": [],
+   "mother": [],
+   "lab": [],
+   "hardening": [
+    "view"
+   ],
+   "qc": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "approve",
+    "export"
+   ],
+   "batch": [
+    "view"
+   ],
+   "sales": [],
+   "dispatch": [],
+   "crm": [],
+   "hr": [],
+   "finance": [],
+   "compliance": [
+    "view",
+    "create",
+    "edit",
+    "export"
+   ],
+   "reports": [
+    "view",
+    "export"
+   ],
+   "settings": []
+  }
+ },
+ {
+  "id": "ROLE-007",
+  "name": "Store Manager",
+  "description": "Store Manager role (demo permissions)",
+  "permissions": {
+   "overview": [
+    "view"
+   ],
+   "master": [
+    "view",
+    "create",
+    "edit",
+    "export"
+   ],
+   "procurement": [
+    "view",
+    "create",
+    "edit",
+    "export",
+    "delete",
+    "approve"
+   ],
+   "inventory": [
+    "view",
+    "create",
+    "edit",
+    "export",
+    "delete"
+   ],
+   "mother": [],
+   "lab": [],
+   "hardening": [],
+   "qc": [],
+   "batch": [],
+   "sales": [],
+   "dispatch": [],
+   "crm": [],
+   "hr": [],
+   "finance": [],
+   "compliance": [],
+   "reports": [
+    "view",
+    "export"
+   ],
+   "settings": []
+  }
+ },
+ {
+  "id": "ROLE-008",
+  "name": "Sales Executive",
+  "description": "Sales Executive role (demo permissions)",
+  "permissions": {
+   "overview": [
+    "view"
+   ],
+   "master": [
+    "view"
+   ],
+   "procurement": [],
+   "inventory": [],
+   "mother": [],
+   "lab": [],
+   "hardening": [],
+   "qc": [],
+   "batch": [],
+   "sales": [
+    "view",
+    "create",
+    "edit",
+    "export"
+   ],
+   "dispatch": [
+    "view"
+   ],
+   "crm": [
+    "view",
+    "create",
+    "edit",
+    "export"
+   ],
+   "hr": [],
+   "finance": [],
+   "compliance": [],
+   "reports": [
+    "view",
+    "export"
+   ],
+   "settings": []
+  }
+ },
+ {
+  "id": "ROLE-009",
+  "name": "Dispatch Executive",
+  "description": "Dispatch Executive role (demo permissions)",
+  "permissions": {
+   "overview": [
+    "view"
+   ],
+   "master": [],
+   "procurement": [],
+   "inventory": [
+    "view"
+   ],
+   "mother": [],
+   "lab": [],
+   "hardening": [],
+   "qc": [],
+   "batch": [
+    "view"
+   ],
+   "sales": [
+    "view"
+   ],
+   "dispatch": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "approve",
+    "export"
+   ],
+   "crm": [
+    "view"
+   ],
+   "hr": [],
+   "finance": [],
+   "compliance": [],
+   "reports": [],
+   "settings": []
+  }
+ },
+ {
+  "id": "ROLE-010",
+  "name": "Accounts Executive",
+  "description": "Accounts Executive role (demo permissions)",
+  "permissions": {
+   "overview": [
+    "view"
+   ],
+   "master": [],
+   "procurement": [
+    "view"
+   ],
+   "inventory": [],
+   "mother": [],
+   "lab": [],
+   "hardening": [],
+   "qc": [],
+   "batch": [],
+   "sales": [
+    "view"
+   ],
+   "dispatch": [],
+   "crm": [],
+   "hr": [],
+   "finance": [
+    "view",
+    "create",
+    "edit",
+    "export",
+    "delete"
+   ],
+   "compliance": [],
+   "reports": [
+    "view",
+    "export"
+   ],
+   "settings": []
+  }
+ },
+ {
+  "id": "ROLE-011",
+  "name": "HR Manager",
+  "description": "HR Manager role (demo permissions)",
+  "permissions": {
+   "overview": [
+    "view"
+   ],
+   "master": [
+    "view"
+   ],
+   "procurement": [],
+   "inventory": [],
+   "mother": [],
+   "lab": [],
+   "hardening": [],
+   "qc": [],
+   "batch": [],
+   "sales": [],
+   "dispatch": [],
+   "crm": [],
+   "hr": [
+    "view",
+    "create",
+    "edit",
+    "delete",
+    "approve",
+    "export"
+   ],
+   "finance": [],
+   "compliance": [
+    "view"
+   ],
+   "reports": [
+    "view",
+    "export"
+   ],
+   "settings": []
+  }
+ }
+]

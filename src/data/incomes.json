@@ -1,0 +1,23 @@
+[
+ {
+  "id": "INC-001",
+  "date": "2026-09-15",
+  "source": "Agri Subsidy",
+  "description": "State horticulture subsidy instalment (demo)",
+  "amount": 150000
+ },
+ {
+  "id": "INC-002",
+  "date": "2026-11-10",
+  "source": "Scrap Sale",
+  "description": "Used glass and plastic scrap",
+  "amount": 6500
+ },
+ {
+  "id": "INC-003",
+  "date": "2026-12-02",
+  "source": "Training Fees",
+  "description": "Farmer training workshop",
+  "amount": 24000
+ }
+]

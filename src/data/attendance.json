@@ -1,0 +1,1502 @@
+[
+ {
+  "id": "ATT-0001",
+  "employeeId": "EMP-001",
+  "date": "2026-12-10",
+  "status": "Half Day",
+  "checkIn": "08:22",
+  "checkOut": "17:37",
+  "shiftId": "SFT-002",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0002",
+  "employeeId": "EMP-002",
+  "date": "2026-12-10",
+  "status": "Present",
+  "checkIn": "08:15",
+  "checkOut": "17:39",
+  "shiftId": "SFT-002",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0003",
+  "employeeId": "EMP-003",
+  "date": "2026-12-10",
+  "status": "Present",
+  "checkIn": "08:47",
+  "checkOut": "17:47",
+  "shiftId": "SFT-002",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0004",
+  "employeeId": "EMP-004",
+  "date": "2026-12-10",
+  "status": "Present",
+  "checkIn": "08:46",
+  "checkOut": "17:32",
+  "shiftId": "SFT-002",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0005",
+  "employeeId": "EMP-005",
+  "date": "2026-12-10",
+  "status": "Present",
+  "checkIn": "08:37",
+  "checkOut": "17:47",
+  "shiftId": "SFT-002",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0006",
+  "employeeId": "EMP-006",
+  "date": "2026-12-10",
+  "status": "Absent",
+  "checkIn": "08:31",
+  "checkOut": "17:38",
+  "shiftId": "SFT-003",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0007",
+  "employeeId": "EMP-007",
+  "date": "2026-12-10",
+  "status": "Present",
+  "checkIn": "08:17",
+  "checkOut": "17:54",
+  "shiftId": "SFT-003",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0008",
+  "employeeId": "EMP-008",
+  "date": "2026-12-10",
+  "status": "Leave",
+  "checkIn": "",
+  "checkOut": "",
+  "shiftId": "SFT-001",
+  "remarks": "Approved leave"
+ },
+ {
+  "id": "ATT-0009",
+  "employeeId": "EMP-009",
+  "date": "2026-12-10",
+  "status": "Present",
+  "checkIn": "08:30",
+  "checkOut": "17:56",
+  "shiftId": "SFT-001",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0010",
+  "employeeId": "EMP-010",
+  "date": "2026-12-10",
+  "status": "Present",
+  "checkIn": "08:15",
+  "checkOut": "17:45",
+  "shiftId": "SFT-001",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0011",
+  "employeeId": "EMP-011",
+  "date": "2026-12-10",
+  "status": "Present",
+  "checkIn": "08:27",
+  "checkOut": "17:53",
+  "shiftId": "SFT-001",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0012",
+  "employeeId": "EMP-012",
+  "date": "2026-12-10",
+  "status": "Present",
+  "checkIn": "08:31",
+  "checkOut": "17:49",
+  "shiftId": "SFT-001",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0013",
+  "employeeId": "EMP-013",
+  "date": "2026-12-10",
+  "status": "Present",
+  "checkIn": "08:43",
+  "checkOut": "17:30",
+  "shiftId": "SFT-001",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0014",
+  "employeeId": "EMP-014",
+  "date": "2026-12-10",
+  "status": "Present",
+  "checkIn": "08:12",
+  "checkOut": "17:55",
+  "shiftId": "SFT-001",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0015",
+  "employeeId": "EMP-015",
+  "date": "2026-12-10",
+  "status": "Present",
+  "checkIn": "08:16",
+  "checkOut": "17:36",
+  "shiftId": "SFT-001",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0016",
+  "employeeId": "EMP-001",
+  "date": "2026-12-09",
+  "status": "Present",
+  "checkIn": "08:44",
+  "checkOut": "17:34",
+  "shiftId": "SFT-002",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0017",
+  "employeeId": "EMP-002",
+  "date": "2026-12-09",
+  "status": "Half Day",
+  "checkIn": "08:40",
+  "checkOut": "17:41",
+  "shiftId": "SFT-002",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0018",
+  "employeeId": "EMP-003",
+  "date": "2026-12-09",
+  "status": "Present",
+  "checkIn": "08:31",
+  "checkOut": "17:46",
+  "shiftId": "SFT-002",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0019",
+  "employeeId": "EMP-004",
+  "date": "2026-12-09",
+  "status": "Present",
+  "checkIn": "08:44",
+  "checkOut": "17:52",
+  "shiftId": "SFT-002",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0020",
+  "employeeId": "EMP-005",
+  "date": "2026-12-09",
+  "status": "Present",
+  "checkIn": "08:25",
+  "checkOut": "17:34",
+  "shiftId": "SFT-002",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0021",
+  "employeeId": "EMP-006",
+  "date": "2026-12-09",
+  "status": "Present",
+  "checkIn": "08:45",
+  "checkOut": "17:42",
+  "shiftId": "SFT-003",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0022",
+  "employeeId": "EMP-007",
+  "date": "2026-12-09",
+  "status": "Present",
+  "checkIn": "08:13",
+  "checkOut": "17:35",
+  "shiftId": "SFT-003",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0023",
+  "employeeId": "EMP-008",
+  "date": "2026-12-09",
+  "status": "Leave",
+  "checkIn": "",
+  "checkOut": "",
+  "shiftId": "SFT-001",
+  "remarks": "Approved leave"
+ },
+ {
+  "id": "ATT-0024",
+  "employeeId": "EMP-009",
+  "date": "2026-12-09",
+  "status": "Present",
+  "checkIn": "08:12",
+  "checkOut": "17:30",
+  "shiftId": "SFT-001",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0025",
+  "employeeId": "EMP-010",
+  "date": "2026-12-09",
+  "status": "Present",
+  "checkIn": "08:45",
+  "checkOut": "17:40",
+  "shiftId": "SFT-001",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0026",
+  "employeeId": "EMP-011",
+  "date": "2026-12-09",
+  "status": "Present",
+  "checkIn": "08:26",
+  "checkOut": "17:58",
+  "shiftId": "SFT-001",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0027",
+  "employeeId": "EMP-012",
+  "date": "2026-12-09",
+  "status": "Present",
+  "checkIn": "08:13",
+  "checkOut": "17:43",
+  "shiftId": "SFT-001",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0028",
+  "employeeId": "EMP-013",
+  "date": "2026-12-09",
+  "status": "Present",
+  "checkIn": "08:49",
+  "checkOut": "17:45",
+  "shiftId": "SFT-001",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0029",
+  "employeeId": "EMP-014",
+  "date": "2026-12-09",
+  "status": "Present",
+  "checkIn": "08:38",
+  "checkOut": "17:49",
+  "shiftId": "SFT-001",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0030",
+  "employeeId": "EMP-015",
+  "date": "2026-12-09",
+  "status": "Present",
+  "checkIn": "08:33",
+  "checkOut": "17:35",
+  "shiftId": "SFT-001",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0031",
+  "employeeId": "EMP-001",
+  "date": "2026-12-08",
+  "status": "Present",
+  "checkIn": "08:29",
+  "checkOut": "17:53",
+  "shiftId": "SFT-002",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0032",
+  "employeeId": "EMP-002",
+  "date": "2026-12-08",
+  "status": "Late",
+  "checkIn": "08:34",
+  "checkOut": "17:53",
+  "shiftId": "SFT-002",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0033",
+  "employeeId": "EMP-003",
+  "date": "2026-12-08",
+  "status": "Half Day",
+  "checkIn": "08:26",
+  "checkOut": "17:55",
+  "shiftId": "SFT-002",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0034",
+  "employeeId": "EMP-004",
+  "date": "2026-12-08",
+  "status": "Present",
+  "checkIn": "08:27",
+  "checkOut": "17:57",
+  "shiftId": "SFT-002",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0035",
+  "employeeId": "EMP-005",
+  "date": "2026-12-08",
+  "status": "Present",
+  "checkIn": "08:27",
+  "checkOut": "17:40",
+  "shiftId": "SFT-002",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0036",
+  "employeeId": "EMP-006",
+  "date": "2026-12-08",
+  "status": "Present",
+  "checkIn": "08:32",
+  "checkOut": "17:35",
+  "shiftId": "SFT-003",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0037",
+  "employeeId": "EMP-007",
+  "date": "2026-12-08",
+  "status": "Present",
+  "checkIn": "08:35",
+  "checkOut": "17:44",
+  "shiftId": "SFT-003",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0038",
+  "employeeId": "EMP-008",
+  "date": "2026-12-08",
+  "status": "Leave",
+  "checkIn": "",
+  "checkOut": "",
+  "shiftId": "SFT-001",
+  "remarks": "Approved leave"
+ },
+ {
+  "id": "ATT-0039",
+  "employeeId": "EMP-009",
+  "date": "2026-12-08",
+  "status": "Half Day",
+  "checkIn": "08:29",
+  "checkOut": "17:51",
+  "shiftId": "SFT-001",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0040",
+  "employeeId": "EMP-010",
+  "date": "2026-12-08",
+  "status": "Present",
+  "checkIn": "08:11",
+  "checkOut": "17:41",
+  "shiftId": "SFT-001",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0041",
+  "employeeId": "EMP-011",
+  "date": "2026-12-08",
+  "status": "Present",
+  "checkIn": "08:16",
+  "checkOut": "17:38",
+  "shiftId": "SFT-001",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0042",
+  "employeeId": "EMP-012",
+  "date": "2026-12-08",
+  "status": "Half Day",
+  "checkIn": "08:12",
+  "checkOut": "17:41",
+  "shiftId": "SFT-001",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0043",
+  "employeeId": "EMP-013",
+  "date": "2026-12-08",
+  "status": "Present",
+  "checkIn": "08:12",
+  "checkOut": "17:52",
+  "shiftId": "SFT-001",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0044",
+  "employeeId": "EMP-014",
+  "date": "2026-12-08",
+  "status": "Present",
+  "checkIn": "08:34",
+  "checkOut": "17:44",
+  "shiftId": "SFT-001",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0045",
+  "employeeId": "EMP-015",
+  "date": "2026-12-08",
+  "status": "Present",
+  "checkIn": "08:30",
+  "checkOut": "17:56",
+  "shiftId": "SFT-001",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0046",
+  "employeeId": "EMP-001",
+  "date": "2026-12-07",
+  "status": "Half Day",
+  "checkIn": "08:30",
+  "checkOut": "17:31",
+  "shiftId": "SFT-002",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0047",
+  "employeeId": "EMP-002",
+  "date": "2026-12-07",
+  "status": "Present",
+  "checkIn": "08:38",
+  "checkOut": "17:43",
+  "shiftId": "SFT-002",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0048",
+  "employeeId": "EMP-003",
+  "date": "2026-12-07",
+  "status": "Present",
+  "checkIn": "08:50",
+  "checkOut": "17:35",
+  "shiftId": "SFT-002",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0049",
+  "employeeId": "EMP-004",
+  "date": "2026-12-07",
+  "status": "Present",
+  "checkIn": "08:39",
+  "checkOut": "17:43",
+  "shiftId": "SFT-002",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0050",
+  "employeeId": "EMP-005",
+  "date": "2026-12-07",
+  "status": "Present",
+  "checkIn": "08:32",
+  "checkOut": "17:45",
+  "shiftId": "SFT-002",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0051",
+  "employeeId": "EMP-006",
+  "date": "2026-12-07",
+  "status": "Present",
+  "checkIn": "08:42",
+  "checkOut": "17:39",
+  "shiftId": "SFT-003",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0052",
+  "employeeId": "EMP-007",
+  "date": "2026-12-07",
+  "status": "Present",
+  "checkIn": "08:37",
+  "checkOut": "17:41",
+  "shiftId": "SFT-003",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0053",
+  "employeeId": "EMP-008",
+  "date": "2026-12-07",
+  "status": "Leave",
+  "checkIn": "",
+  "checkOut": "",
+  "shiftId": "SFT-001",
+  "remarks": "Approved leave"
+ },
+ {
+  "id": "ATT-0054",
+  "employeeId": "EMP-009",
+  "date": "2026-12-07",
+  "status": "Present",
+  "checkIn": "08:10",
+  "checkOut": "17:50",
+  "shiftId": "SFT-001",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0055",
+  "employeeId": "EMP-010",
+  "date": "2026-12-07",
+  "status": "Present",
+  "checkIn": "08:49",
+  "checkOut": "17:56",
+  "shiftId": "SFT-001",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0056",
+  "employeeId": "EMP-011",
+  "date": "2026-12-07",
+  "status": "Present",
+  "checkIn": "08:36",
+  "checkOut": "17:49",
+  "shiftId": "SFT-001",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0057",
+  "employeeId": "EMP-012",
+  "date": "2026-12-07",
+  "status": "Present",
+  "checkIn": "08:34",
+  "checkOut": "17:58",
+  "shiftId": "SFT-001",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0058",
+  "employeeId": "EMP-013",
+  "date": "2026-12-07",
+  "status": "Present",
+  "checkIn": "08:23",
+  "checkOut": "17:52",
+  "shiftId": "SFT-001",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0059",
+  "employeeId": "EMP-014",
+  "date": "2026-12-07",
+  "status": "Present",
+  "checkIn": "08:44",
+  "checkOut": "17:51",
+  "shiftId": "SFT-001",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0060",
+  "employeeId": "EMP-015",
+  "date": "2026-12-07",
+  "status": "Present",
+  "checkIn": "08:15",
+  "checkOut": "17:31",
+  "shiftId": "SFT-001",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0061",
+  "employeeId": "EMP-001",
+  "date": "2026-12-05",
+  "status": "Present",
+  "checkIn": "08:33",
+  "checkOut": "17:53",
+  "shiftId": "SFT-002",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0062",
+  "employeeId": "EMP-002",
+  "date": "2026-12-05",
+  "status": "Present",
+  "checkIn": "08:42",
+  "checkOut": "17:55",
+  "shiftId": "SFT-002",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0063",
+  "employeeId": "EMP-003",
+  "date": "2026-12-05",
+  "status": "Present",
+  "checkIn": "08:14",
+  "checkOut": "17:30",
+  "shiftId": "SFT-002",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0064",
+  "employeeId": "EMP-004",
+  "date": "2026-12-05",
+  "status": "Present",
+  "checkIn": "08:13",
+  "checkOut": "17:32",
+  "shiftId": "SFT-002",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0065",
+  "employeeId": "EMP-005",
+  "date": "2026-12-05",
+  "status": "Present",
+  "checkIn": "08:39",
+  "checkOut": "17:41",
+  "shiftId": "SFT-002",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0066",
+  "employeeId": "EMP-006",
+  "date": "2026-12-05",
+  "status": "Late",
+  "checkIn": "08:27",
+  "checkOut": "17:54",
+  "shiftId": "SFT-003",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0067",
+  "employeeId": "EMP-007",
+  "date": "2026-12-05",
+  "status": "Half Day",
+  "checkIn": "08:12",
+  "checkOut": "17:31",
+  "shiftId": "SFT-003",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0068",
+  "employeeId": "EMP-008",
+  "date": "2026-12-05",
+  "status": "Leave",
+  "checkIn": "",
+  "checkOut": "",
+  "shiftId": "SFT-001",
+  "remarks": "Approved leave"
+ },
+ {
+  "id": "ATT-0069",
+  "employeeId": "EMP-009",
+  "date": "2026-12-05",
+  "status": "Present",
+  "checkIn": "08:29",
+  "checkOut": "17:57",
+  "shiftId": "SFT-001",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0070",
+  "employeeId": "EMP-010",
+  "date": "2026-12-05",
+  "status": "Present",
+  "checkIn": "08:33",
+  "checkOut": "17:31",
+  "shiftId": "SFT-001",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0071",
+  "employeeId": "EMP-011",
+  "date": "2026-12-05",
+  "status": "Present",
+  "checkIn": "08:11",
+  "checkOut": "17:35",
+  "shiftId": "SFT-001",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0072",
+  "employeeId": "EMP-012",
+  "date": "2026-12-05",
+  "status": "Present",
+  "checkIn": "08:24",
+  "checkOut": "17:34",
+  "shiftId": "SFT-001",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0073",
+  "employeeId": "EMP-013",
+  "date": "2026-12-05",
+  "status": "Present",
+  "checkIn": "08:44",
+  "checkOut": "17:58",
+  "shiftId": "SFT-001",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0074",
+  "employeeId": "EMP-014",
+  "date": "2026-12-05",
+  "status": "Present",
+  "checkIn": "08:27",
+  "checkOut": "17:55",
+  "shiftId": "SFT-001",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0075",
+  "employeeId": "EMP-015",
+  "date": "2026-12-05",
+  "status": "Present",
+  "checkIn": "08:42",
+  "checkOut": "17:39",
+  "shiftId": "SFT-001",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0076",
+  "employeeId": "EMP-001",
+  "date": "2026-12-04",
+  "status": "Present",
+  "checkIn": "08:46",
+  "checkOut": "17:53",
+  "shiftId": "SFT-002",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0077",
+  "employeeId": "EMP-002",
+  "date": "2026-12-04",
+  "status": "Present",
+  "checkIn": "08:44",
+  "checkOut": "17:53",
+  "shiftId": "SFT-002",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0078",
+  "employeeId": "EMP-003",
+  "date": "2026-12-04",
+  "status": "Present",
+  "checkIn": "08:20",
+  "checkOut": "17:32",
+  "shiftId": "SFT-002",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0079",
+  "employeeId": "EMP-004",
+  "date": "2026-12-04",
+  "status": "Present",
+  "checkIn": "08:48",
+  "checkOut": "17:32",
+  "shiftId": "SFT-002",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0080",
+  "employeeId": "EMP-005",
+  "date": "2026-12-04",
+  "status": "Present",
+  "checkIn": "08:40",
+  "checkOut": "17:35",
+  "shiftId": "SFT-002",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0081",
+  "employeeId": "EMP-006",
+  "date": "2026-12-04",
+  "status": "Present",
+  "checkIn": "08:38",
+  "checkOut": "17:36",
+  "shiftId": "SFT-003",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0082",
+  "employeeId": "EMP-007",
+  "date": "2026-12-04",
+  "status": "Present",
+  "checkIn": "08:44",
+  "checkOut": "17:49",
+  "shiftId": "SFT-003",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0083",
+  "employeeId": "EMP-008",
+  "date": "2026-12-04",
+  "status": "Leave",
+  "checkIn": "",
+  "checkOut": "",
+  "shiftId": "SFT-001",
+  "remarks": "Approved leave"
+ },
+ {
+  "id": "ATT-0084",
+  "employeeId": "EMP-009",
+  "date": "2026-12-04",
+  "status": "Present",
+  "checkIn": "08:39",
+  "checkOut": "17:59",
+  "shiftId": "SFT-001",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0085",
+  "employeeId": "EMP-010",
+  "date": "2026-12-04",
+  "status": "Half Day",
+  "checkIn": "08:48",
+  "checkOut": "17:56",
+  "shiftId": "SFT-001",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0086",
+  "employeeId": "EMP-011",
+  "date": "2026-12-04",
+  "status": "Present",
+  "checkIn": "08:19",
+  "checkOut": "17:49",
+  "shiftId": "SFT-001",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0087",
+  "employeeId": "EMP-012",
+  "date": "2026-12-04",
+  "status": "Present",
+  "checkIn": "08:16",
+  "checkOut": "17:53",
+  "shiftId": "SFT-001",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0088",
+  "employeeId": "EMP-013",
+  "date": "2026-12-04",
+  "status": "Present",
+  "checkIn": "08:22",
+  "checkOut": "17:58",
+  "shiftId": "SFT-001",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0089",
+  "employeeId": "EMP-014",
+  "date": "2026-12-04",
+  "status": "Present",
+  "checkIn": "08:22",
+  "checkOut": "17:38",
+  "shiftId": "SFT-001",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0090",
+  "employeeId": "EMP-015",
+  "date": "2026-12-04",
+  "status": "Half Day",
+  "checkIn": "08:29",
+  "checkOut": "17:34",
+  "shiftId": "SFT-001",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0091",
+  "employeeId": "EMP-001",
+  "date": "2026-12-03",
+  "status": "Present",
+  "checkIn": "08:25",
+  "checkOut": "17:45",
+  "shiftId": "SFT-002",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0092",
+  "employeeId": "EMP-002",
+  "date": "2026-12-03",
+  "status": "Present",
+  "checkIn": "08:27",
+  "checkOut": "17:37",
+  "shiftId": "SFT-002",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0093",
+  "employeeId": "EMP-003",
+  "date": "2026-12-03",
+  "status": "Present",
+  "checkIn": "08:39",
+  "checkOut": "17:40",
+  "shiftId": "SFT-002",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0094",
+  "employeeId": "EMP-004",
+  "date": "2026-12-03",
+  "status": "Present",
+  "checkIn": "08:34",
+  "checkOut": "17:35",
+  "shiftId": "SFT-002",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0095",
+  "employeeId": "EMP-005",
+  "date": "2026-12-03",
+  "status": "Present",
+  "checkIn": "08:44",
+  "checkOut": "17:36",
+  "shiftId": "SFT-002",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0096",
+  "employeeId": "EMP-006",
+  "date": "2026-12-03",
+  "status": "Present",
+  "checkIn": "08:33",
+  "checkOut": "17:55",
+  "shiftId": "SFT-003",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0097",
+  "employeeId": "EMP-007",
+  "date": "2026-12-03",
+  "status": "Present",
+  "checkIn": "08:50",
+  "checkOut": "17:34",
+  "shiftId": "SFT-003",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0098",
+  "employeeId": "EMP-008",
+  "date": "2026-12-03",
+  "status": "Leave",
+  "checkIn": "",
+  "checkOut": "",
+  "shiftId": "SFT-001",
+  "remarks": "Approved leave"
+ },
+ {
+  "id": "ATT-0099",
+  "employeeId": "EMP-009",
+  "date": "2026-12-03",
+  "status": "Present",
+  "checkIn": "08:20",
+  "checkOut": "17:56",
+  "shiftId": "SFT-001",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0100",
+  "employeeId": "EMP-010",
+  "date": "2026-12-03",
+  "status": "Present",
+  "checkIn": "08:26",
+  "checkOut": "17:34",
+  "shiftId": "SFT-001",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0101",
+  "employeeId": "EMP-011",
+  "date": "2026-12-03",
+  "status": "Present",
+  "checkIn": "08:10",
+  "checkOut": "17:53",
+  "shiftId": "SFT-001",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0102",
+  "employeeId": "EMP-012",
+  "date": "2026-12-03",
+  "status": "Present",
+  "checkIn": "08:47",
+  "checkOut": "17:58",
+  "shiftId": "SFT-001",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0103",
+  "employeeId": "EMP-013",
+  "date": "2026-12-03",
+  "status": "Present",
+  "checkIn": "08:50",
+  "checkOut": "17:37",
+  "shiftId": "SFT-001",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0104",
+  "employeeId": "EMP-014",
+  "date": "2026-12-03",
+  "status": "Late",
+  "checkIn": "08:31",
+  "checkOut": "17:56",
+  "shiftId": "SFT-001",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0105",
+  "employeeId": "EMP-015",
+  "date": "2026-12-03",
+  "status": "Present",
+  "checkIn": "08:13",
+  "checkOut": "17:35",
+  "shiftId": "SFT-001",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0106",
+  "employeeId": "EMP-001",
+  "date": "2026-12-02",
+  "status": "Late",
+  "checkIn": "08:19",
+  "checkOut": "17:47",
+  "shiftId": "SFT-002",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0107",
+  "employeeId": "EMP-002",
+  "date": "2026-12-02",
+  "status": "Present",
+  "checkIn": "08:40",
+  "checkOut": "17:39",
+  "shiftId": "SFT-002",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0108",
+  "employeeId": "EMP-003",
+  "date": "2026-12-02",
+  "status": "Absent",
+  "checkIn": "08:20",
+  "checkOut": "17:37",
+  "shiftId": "SFT-002",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0109",
+  "employeeId": "EMP-004",
+  "date": "2026-12-02",
+  "status": "Present",
+  "checkIn": "08:31",
+  "checkOut": "17:37",
+  "shiftId": "SFT-002",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0110",
+  "employeeId": "EMP-005",
+  "date": "2026-12-02",
+  "status": "Present",
+  "checkIn": "08:20",
+  "checkOut": "17:49",
+  "shiftId": "SFT-002",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0111",
+  "employeeId": "EMP-006",
+  "date": "2026-12-02",
+  "status": "Present",
+  "checkIn": "08:46",
+  "checkOut": "17:35",
+  "shiftId": "SFT-003",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0112",
+  "employeeId": "EMP-007",
+  "date": "2026-12-02",
+  "status": "Present",
+  "checkIn": "08:41",
+  "checkOut": "17:50",
+  "shiftId": "SFT-003",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0113",
+  "employeeId": "EMP-008",
+  "date": "2026-12-02",
+  "status": "Leave",
+  "checkIn": "",
+  "checkOut": "",
+  "shiftId": "SFT-001",
+  "remarks": "Approved leave"
+ },
+ {
+  "id": "ATT-0114",
+  "employeeId": "EMP-009",
+  "date": "2026-12-02",
+  "status": "Present",
+  "checkIn": "08:17",
+  "checkOut": "17:55",
+  "shiftId": "SFT-001",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0115",
+  "employeeId": "EMP-010",
+  "date": "2026-12-02",
+  "status": "Present",
+  "checkIn": "08:25",
+  "checkOut": "17:56",
+  "shiftId": "SFT-001",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0116",
+  "employeeId": "EMP-011",
+  "date": "2026-12-02",
+  "status": "Present",
+  "checkIn": "08:47",
+  "checkOut": "17:34",
+  "shiftId": "SFT-001",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0117",
+  "employeeId": "EMP-012",
+  "date": "2026-12-02",
+  "status": "Half Day",
+  "checkIn": "08:41",
+  "checkOut": "17:46",
+  "shiftId": "SFT-001",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0118",
+  "employeeId": "EMP-013",
+  "date": "2026-12-02",
+  "status": "Present",
+  "checkIn": "08:41",
+  "checkOut": "17:50",
+  "shiftId": "SFT-001",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0119",
+  "employeeId": "EMP-014",
+  "date": "2026-12-02",
+  "status": "Present",
+  "checkIn": "08:18",
+  "checkOut": "17:47",
+  "shiftId": "SFT-001",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0120",
+  "employeeId": "EMP-015",
+  "date": "2026-12-02",
+  "status": "Present",
+  "checkIn": "08:19",
+  "checkOut": "17:33",
+  "shiftId": "SFT-001",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0121",
+  "employeeId": "EMP-001",
+  "date": "2026-12-01",
+  "status": "Present",
+  "checkIn": "08:48",
+  "checkOut": "17:48",
+  "shiftId": "SFT-002",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0122",
+  "employeeId": "EMP-002",
+  "date": "2026-12-01",
+  "status": "Present",
+  "checkIn": "08:12",
+  "checkOut": "17:33",
+  "shiftId": "SFT-002",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0123",
+  "employeeId": "EMP-003",
+  "date": "2026-12-01",
+  "status": "Present",
+  "checkIn": "08:30",
+  "checkOut": "17:39",
+  "shiftId": "SFT-002",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0124",
+  "employeeId": "EMP-004",
+  "date": "2026-12-01",
+  "status": "Present",
+  "checkIn": "08:22",
+  "checkOut": "17:32",
+  "shiftId": "SFT-002",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0125",
+  "employeeId": "EMP-005",
+  "date": "2026-12-01",
+  "status": "Present",
+  "checkIn": "08:20",
+  "checkOut": "17:34",
+  "shiftId": "SFT-002",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0126",
+  "employeeId": "EMP-006",
+  "date": "2026-12-01",
+  "status": "Present",
+  "checkIn": "08:25",
+  "checkOut": "17:39",
+  "shiftId": "SFT-003",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0127",
+  "employeeId": "EMP-007",
+  "date": "2026-12-01",
+  "status": "Present",
+  "checkIn": "08:47",
+  "checkOut": "17:54",
+  "shiftId": "SFT-003",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0128",
+  "employeeId": "EMP-008",
+  "date": "2026-12-01",
+  "status": "Leave",
+  "checkIn": "",
+  "checkOut": "",
+  "shiftId": "SFT-001",
+  "remarks": "Approved leave"
+ },
+ {
+  "id": "ATT-0129",
+  "employeeId": "EMP-009",
+  "date": "2026-12-01",
+  "status": "Present",
+  "checkIn": "08:31",
+  "checkOut": "17:32",
+  "shiftId": "SFT-001",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0130",
+  "employeeId": "EMP-010",
+  "date": "2026-12-01",
+  "status": "Present",
+  "checkIn": "08:22",
+  "checkOut": "17:40",
+  "shiftId": "SFT-001",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0131",
+  "employeeId": "EMP-011",
+  "date": "2026-12-01",
+  "status": "Present",
+  "checkIn": "08:16",
+  "checkOut": "17:30",
+  "shiftId": "SFT-001",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0132",
+  "employeeId": "EMP-012",
+  "date": "2026-12-01",
+  "status": "Present",
+  "checkIn": "08:46",
+  "checkOut": "17:43",
+  "shiftId": "SFT-001",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0133",
+  "employeeId": "EMP-013",
+  "date": "2026-12-01",
+  "status": "Present",
+  "checkIn": "08:34",
+  "checkOut": "17:58",
+  "shiftId": "SFT-001",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0134",
+  "employeeId": "EMP-014",
+  "date": "2026-12-01",
+  "status": "Present",
+  "checkIn": "08:43",
+  "checkOut": "17:53",
+  "shiftId": "SFT-001",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0135",
+  "employeeId": "EMP-015",
+  "date": "2026-12-01",
+  "status": "Present",
+  "checkIn": "08:31",
+  "checkOut": "17:53",
+  "shiftId": "SFT-001",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0136",
+  "employeeId": "EMP-001",
+  "date": "2026-11-30",
+  "status": "Present",
+  "checkIn": "08:12",
+  "checkOut": "17:56",
+  "shiftId": "SFT-002",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0137",
+  "employeeId": "EMP-002",
+  "date": "2026-11-30",
+  "status": "Present",
+  "checkIn": "08:37",
+  "checkOut": "17:30",
+  "shiftId": "SFT-002",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0138",
+  "employeeId": "EMP-003",
+  "date": "2026-11-30",
+  "status": "Present",
+  "checkIn": "08:13",
+  "checkOut": "17:41",
+  "shiftId": "SFT-002",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0139",
+  "employeeId": "EMP-004",
+  "date": "2026-11-30",
+  "status": "Present",
+  "checkIn": "08:40",
+  "checkOut": "17:32",
+  "shiftId": "SFT-002",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0140",
+  "employeeId": "EMP-005",
+  "date": "2026-11-30",
+  "status": "Late",
+  "checkIn": "08:40",
+  "checkOut": "17:57",
+  "shiftId": "SFT-002",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0141",
+  "employeeId": "EMP-006",
+  "date": "2026-11-30",
+  "status": "Present",
+  "checkIn": "08:22",
+  "checkOut": "17:56",
+  "shiftId": "SFT-003",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0142",
+  "employeeId": "EMP-007",
+  "date": "2026-11-30",
+  "status": "Late",
+  "checkIn": "08:24",
+  "checkOut": "17:35",
+  "shiftId": "SFT-003",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0143",
+  "employeeId": "EMP-008",
+  "date": "2026-11-30",
+  "status": "Leave",
+  "checkIn": "",
+  "checkOut": "",
+  "shiftId": "SFT-001",
+  "remarks": "Approved leave"
+ },
+ {
+  "id": "ATT-0144",
+  "employeeId": "EMP-009",
+  "date": "2026-11-30",
+  "status": "Present",
+  "checkIn": "08:35",
+  "checkOut": "17:44",
+  "shiftId": "SFT-001",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0145",
+  "employeeId": "EMP-010",
+  "date": "2026-11-30",
+  "status": "Present",
+  "checkIn": "08:50",
+  "checkOut": "17:32",
+  "shiftId": "SFT-001",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0146",
+  "employeeId": "EMP-011",
+  "date": "2026-11-30",
+  "status": "Present",
+  "checkIn": "08:33",
+  "checkOut": "17:50",
+  "shiftId": "SFT-001",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0147",
+  "employeeId": "EMP-012",
+  "date": "2026-11-30",
+  "status": "Half Day",
+  "checkIn": "08:10",
+  "checkOut": "17:45",
+  "shiftId": "SFT-001",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0148",
+  "employeeId": "EMP-013",
+  "date": "2026-11-30",
+  "status": "Present",
+  "checkIn": "08:47",
+  "checkOut": "17:45",
+  "shiftId": "SFT-001",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0149",
+  "employeeId": "EMP-014",
+  "date": "2026-11-30",
+  "status": "Present",
+  "checkIn": "08:21",
+  "checkOut": "17:54",
+  "shiftId": "SFT-001",
+  "remarks": ""
+ },
+ {
+  "id": "ATT-0150",
+  "employeeId": "EMP-015",
+  "date": "2026-11-30",
+  "status": "Absent",
+  "checkIn": "08:24",
+  "checkOut": "17:33",
+  "shiftId": "SFT-001",
+  "remarks": ""
+ }
+]
