@@ -46,6 +46,16 @@ export const orderService = {
     const others = sum(ds.list('batchAllocations').filter((a) => a.orderId === o.id && a.status !== 'Cancelled' && a.id !== (ex && ex.id)), 'qty');
     if (v.status !== 'Cancelled' && others + v.qty > o.qty) fail(`Allocation exceeds order quantity (${o.qty - others} still unallocated)`, { qty: `Max ${o.qty - others}` });
   },
+  dispatchInfo(orderId, allocationId, exId) {
+    const o = ds.get('salesOrders', orderId); if (!o) return null;
+    const live = ds.list('dispatches').filter((d) => d.orderId === orderId && d.status !== 'Cancelled' && d.id !== exId);
+    const done = sum(live.filter((d) => ['Dispatched', 'Delivered'].includes(d.status)), 'qty'), packed = sum(live.filter((d) => d.status === 'Packed'), 'qty');
+    const allocated = this.allocated(orderId), remaining = Math.max(0, o.qty - done - packed);
+    const al = allocationId ? ds.get('batchAllocations', allocationId) : null;
+    const allocUsed = al ? sum(ds.list('dispatches').filter((d) => d.allocationId === al.id && d.status !== 'Cancelled' && d.id !== exId), 'qty') : 0;
+    const allocRemaining = al ? Math.max(0, al.qty - allocUsed) : 0;
+    return { ordered: o.qty, allocated, done, packed, remaining, allocQty: al ? al.qty : 0, allocRemaining, suggest: al ? Math.min(remaining, allocRemaining) : Math.min(remaining, allocated - done - packed) };
+  },
   validateDispatch(v, ex) {
     const al = ds.get('batchAllocations', v.allocationId); if (!al) fail('Select a batch allocation', { allocationId: 'Allocation required' });
     if (al.status === 'Cancelled') fail('Allocation is cancelled');
