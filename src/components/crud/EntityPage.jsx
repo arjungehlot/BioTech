@@ -77,7 +77,7 @@ export default function EntityPage({ entity, title, description, baseFilter: bfP
         </>}
       />
       <Drawer
-        variant={cfg.modal ? 'modal' : 'drawer'}
+        variant={cfg.modal ? 'modal' : 'drawer'} maxW={cfg.modalWidth}
         open={!!drawer} onClose={close}
         title={drawer ? (drawer.mode === 'add' ? `Add ${cfg.title}` : drawer.mode === 'edit' ? `Edit ${cfg.title}` : `${cfg.title} Details`) : ''}
         description={drawer ? (drawer.mode === 'view' ? cfg.description : 'Fields marked * are required') : ''}

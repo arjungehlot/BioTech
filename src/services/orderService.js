@@ -56,6 +56,13 @@ export const orderService = {
     const allocRemaining = al ? Math.max(0, al.qty - allocUsed) : 0;
     return { ordered: o.qty, allocated, done, packed, remaining, allocQty: al ? al.qty : 0, allocRemaining, suggest: al ? Math.min(remaining, allocRemaining) : Math.min(remaining, allocated - done - packed) };
   },
+  allocInfo(orderId, batchId, exId) {
+    const o = ds.get('salesOrders', orderId); const ex = exId ? ds.get('batchAllocations', exId) : null;
+    const others = o ? sum(ds.list('batchAllocations').filter((a) => a.orderId === orderId && a.status !== 'Cancelled' && a.id !== exId), 'qty') : 0;
+    const remaining = o ? Math.max(0, o.qty - others) : 0;
+    let b = null; if (batchId) { const sm = batchService.summary(batchId); const own = ex && ex.status !== 'Cancelled' && ex.batchId === batchId ? ex.qty : 0; b = { id: batchId, variety: (sm.batch || {}).variety, stage: sm.stage, approved: sm.approvedTotal, dispatched: sm.dispatched, reserved: sm.reserved - own, saleable: sm.saleable + own }; }
+    return { order: o, ordered: o ? o.qty : 0, allocated: others, remaining, batch: b, suggest: o && b ? Math.min(remaining, b.saleable) : 0 };
+  },
   validateDispatch(v, ex) {
     const al = ds.get('batchAllocations', v.allocationId); if (!al) fail('Select a batch allocation', { allocationId: 'Allocation required' });
     if (al.status === 'Cancelled') fail('Allocation is cancelled');

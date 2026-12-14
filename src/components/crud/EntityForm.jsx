@@ -52,7 +52,7 @@ export default function EntityForm({ cfg, mode, existing, initial, formId, onSav
     if (!cfg.autoFill || mode !== 'add') return;
     const patch = cfg.autoFill(values, existing) || {};
     Object.entries(patch).forEach(([k, v]) => { if (values[k] !== v) setValue(k, v, { shouldValidate: false }); });
-  }, [values.orderId, values.allocationId]); // eslint-disable-line
+  }, (cfg.autoFillKeys || ['orderId', 'allocationId']).map((k) => values[k])); // eslint-disable-line
   const li = cfg.lineItems; const [items, setItems] = useState(() => (li ? ((existing && li.fromLegacy ? li.fromLegacy(existing) : (initial && initial.items) || []).length ? (existing ? li.fromLegacy(existing) : initial.items).map((i) => ({ ...i })) : [li.blank()]) : [])); const [itemsErr, setItemsErr] = useState('');
   useEffect(() => { if (li) { const base = mode === 'edit' && existing ? li.fromLegacy(existing) : (initial && initial.items) || []; setItems(base.length ? base.map((i) => ({ ...i })) : [li.blank()]); setItemsErr(''); } }, [existing, mode, initial]); // eslint-disable-line
   const sections = useMemo(() => { const m = new Map(); let cur = 'Details'; fields.forEach((f) => { const s = (cur = f.section || cur); if (!m.has(s)) m.set(s, []); m.get(s).push(f); }); return [...m.entries()]; }, [cfg]); // eslint-disable-line
@@ -73,7 +73,7 @@ export default function EntityForm({ cfg, mode, existing, initial, formId, onSav
           <h3 className={`flex items-center gap-2 text-[10.5px] font-semibold uppercase tracking-wider text-primary-700 ${cfg.modal ? "mb-1.5" : "mb-2.5"}`}><span className="w-1 h-3 rounded-full bg-primary-500" />{name}</h3>
           <div className={`grid grid-cols-2 gap-x-3 gap-y-2.5 ${cfg.formCols === 4 ? 'md:grid-cols-4' : ''}`}>{(cfg.formCols === 4 ? fs.map((f) => ({ f, span2: false })) : layout(fs)).map(({ f, span2 }) => <FieldInput key={f.name} f={f} span2={span2} four={cfg.formCols === 4} control={control} register={register} errors={errors} values={values} mode={mode} />)}</div>
         </section>
-        {cfg.formInfo && cfg.formInfoAfter === name && <cfg.formInfo values={values} existing={existing} />}
+        {cfg.formInfo && cfg.formInfoAfter === name && <cfg.formInfo values={values} existing={existing} setValue={setValue} />}
         {li && li.after === name && <LineItems cfg={cfg} items={items} setItems={(v) => { setItems(v); setItemsErr(''); }} error={itemsErr} />}
         </Fragment>
       ))}

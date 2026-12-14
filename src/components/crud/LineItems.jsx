@@ -7,28 +7,29 @@ import { lineAmount, poTotals } from '../../lib/po';
 const inp = 'w-full h-7 rounded-md border border-slate-200 bg-white px-2 text-[12.5px] text-right tabular-nums focus:outline-none focus:ring-2 focus:ring-primary-200 focus:border-primary-400';
 
 export default function LineItems({ cfg, items, setItems, error }) {
-  const li = cfg.lineItems; const mats = ds.list('rawMaterials').filter((m) => m.status !== 'Inactive');
-  const used = new Set(items.map((i) => i.materialId));
+  const li = cfg.lineItems; const coll = li.refCollection || 'rawMaterials'; const key = li.refKey || 'materialId'; const noun = li.refLabel || 'Material';
+  const mats = ds.list(coll).filter((m) => m.status !== 'Inactive');
+  const used = new Set(items.map((i) => i[key]));
   const set = (idx, patch) => setItems(items.map((it, k) => (k === idx ? { ...it, ...patch } : it)));
-  const pick = (idx, id) => { const m = ds.get('rawMaterials', id) || {}; set(idx, { materialId: id, rate: items[idx].rate === '' || items[idx].rate == null ? (m.price ?? '') : items[idx].rate }); };
+  const pick = (idx, id) => { const m = ds.get(coll, id) || {}; set(idx, { [key]: id, rate: items[idx].rate === '' || items[idx].rate == null ? (m.price ?? '') : items[idx].rate }); };
   const t = poTotals(items);
   return (
     <section className="rounded-xl border border-slate-200 bg-white overflow-hidden shadow-[0_1px_2px_rgba(16,24,40,.03)]">
       <div className="flex items-center justify-between px-3 py-1.5 bg-gradient-to-r from-primary-50 to-white border-b border-slate-100">
         <h3 className="flex items-center gap-2 text-[10.5px] font-semibold uppercase tracking-wider text-primary-700"><span className="w-1 h-3 rounded-full bg-primary-500" />{li.title || 'Items'} <span className="normal-case tracking-normal text-slate-400 font-medium">({items.length})</span></h3>
-        <button type="button" className="inline-flex items-center gap-1 h-6 px-2.5 rounded-md bg-primary-600 hover:bg-primary-700 text-white text-[11.5px] font-medium" onClick={() => setItems([...items, li.blank()])}><Plus size={13} />Add item</button>
+        <button type="button" className="inline-flex items-center gap-1 h-6 px-2.5 rounded-md bg-primary-600 hover:bg-primary-700 text-white text-[11.5px] font-medium" onClick={() => setItems([...items, li.blank()])}><Plus size={13} />{li.addLabel || 'Add item'}</button>
       </div>
       <div className="overflow-x-auto">
-        <table className="w-full min-w-[780px]">
+        <table className="w-full min-w-[720px]">
           <thead><tr className="text-[10px] uppercase tracking-wide text-slate-500 bg-slate-50/70">
-            <th className="px-2 py-1 w-7 text-left">#</th><th className="px-2 py-1 text-left">Material <span className="text-red-500">*</span></th><th className="px-2 py-1 w-12 text-left">Unit</th>
+            <th className="px-2 py-1 w-7 text-left">#</th><th className="px-2 py-1 text-left">{noun} <span className="text-red-500">*</span></th><th className="px-2 py-1 w-12 text-left">Unit</th>
             <th className="px-2 py-1 w-[84px] text-right">Qty <span className="text-red-500">*</span></th><th className="px-2 py-1 w-[100px] text-right">Rate (₹) <span className="text-red-500">*</span></th><th className="px-2 py-1 w-[92px] text-right">Disc. (₹)</th><th className="px-2 py-1 w-[68px] text-right">Tax %</th><th className="px-2 py-1 w-[104px] text-right">Amount</th><th className="w-8" />
           </tr></thead>
           <tbody>
-            {items.map((it, idx) => { const m = ds.get('rawMaterials', it.materialId) || {}; return (
+            {items.map((it, idx) => { const m = ds.get(coll, it[key]) || {}; return (
               <tr key={idx} className="border-t border-slate-100 align-middle">
                 <td className="px-2 py-[3px] text-[11px] text-slate-400">{idx + 1}</td>
-                <td className="px-2 py-[3px] min-w-[220px]"><Combobox compact value={it.materialId || ''} onChange={(v) => pick(idx, v)} placeholder="Select material" clearable={false} options={mats.filter((x) => x.id === it.materialId || !used.has(x.id)).map((x) => ({ value: x.id, label: `${x.name} (${x.unit})`, sub: `Stock ${num(x.currentStock, 2)} · min ${x.minStock}` }))} /></td>
+                <td className="px-2 py-[3px] min-w-[220px]"><Combobox compact value={it[key] || ''} onChange={(v) => pick(idx, v)} placeholder={`Select ${noun.toLowerCase()}`} clearable={false} options={mats.filter((x) => x.id === it[key] || !used.has(x.id)).map((x) => (li.option ? li.option(x) : { value: x.id, label: `${x.name} (${x.unit})`, sub: `Stock ${num(x.currentStock, 2)} · min ${x.minStock}` }))} /></td>
                 <td className="px-2 py-[3px] text-[12px] text-slate-500">{m.unit || '–'}</td>
                 <td className="px-2 py-[3px]"><input className={inp} type="number" min="0" step="any" value={it.qty ?? ''} onChange={(e) => set(idx, { qty: e.target.value })} placeholder="0" /></td>
                 <td className="px-2 py-[3px]"><input className={inp} type="number" min="0" step="any" value={it.rate ?? ''} onChange={(e) => set(idx, { rate: e.target.value })} placeholder="0.00" /></td>

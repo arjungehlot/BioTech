@@ -16,7 +16,7 @@ import { useEffect } from 'react';
 
 const L = (f, n) => lazy(() => f().then((m) => ({ default: n ? m[n] : m.default })));
 const PAGES = {
-  Dashboard: L(() => import('./pages/Dashboard')), Notifications: L(() => import('./pages/Notifications')), Traceability: L(() => import('./pages/Traceability')), Payroll: L(() => import('./pages/Misc'), 'Payroll'), FinancialSummary: L(() => import('./pages/Misc'), 'FinancialSummary'), NcsTcp: L(() => import('./pages/Misc'), 'NcsTcp'),
+  Dashboard: L(() => import('./pages/Dashboard')), Notifications: L(() => import('./pages/Notifications')), ItemMaster: L(() => import('./pages/ItemMaster')), Traceability: L(() => import('./pages/Traceability')), Payroll: L(() => import('./pages/Misc'), 'Payroll'), FinancialSummary: L(() => import('./pages/Misc'), 'FinancialSummary'), NcsTcp: L(() => import('./pages/Misc'), 'NcsTcp'),
   Roles: L(() => import('./pages/Settings'), 'Roles'), CompanySettings: L(() => import('./pages/Settings'), 'CompanySettings'), NotificationSettings: L(() => import('./pages/Settings'), 'NotificationSettings'), NumberingSettings: L(() => import('./pages/Settings'), 'NumberingSettings'), Backup: L(() => import('./pages/Settings'), 'Backup'), Preferences: L(() => import('./pages/Settings'), 'Preferences'),
 };
 const BatchDetail = L(() => import('./pages/BatchDetail')); const ReportsPage = L(() => import('./pages/ReportsPage'));

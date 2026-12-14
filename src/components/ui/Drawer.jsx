@@ -3,7 +3,7 @@ import { createPortal } from 'react-dom';
 import { AnimatePresence, motion } from 'framer-motion';
 import { X } from 'lucide-react';
 
-export default function Drawer({ open, onClose, title, description, recordId, children, footer, width = 'sm:w-[540px]', actions, variant = 'drawer' }) {
+export default function Drawer({ open, onClose, title, description, recordId, children, footer, width = 'sm:w-[540px]', actions, variant = 'drawer', maxW = 'max-w-5xl' }) {
   useEffect(() => { if (!open) return; const h = (e) => e.key === 'Escape' && onClose(); window.addEventListener('keydown', h); return () => window.removeEventListener('keydown', h); }, [open, onClose]);
   const inner = (
     <>
@@ -26,7 +26,7 @@ export default function Drawer({ open, onClose, title, description, recordId, ch
           <motion.div key="bd" className="fixed inset-0 bg-navy-900/30 z-40" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} onClick={onClose} />
           {variant === 'modal' ? (
             <div key="md" className="fixed inset-0 z-50 grid place-items-center p-3 sm:p-6 pointer-events-none">
-              <motion.div role="dialog" aria-modal="true" className="pointer-events-auto w-full max-w-5xl max-h-[92vh] bg-white rounded-2xl shadow-drawer flex flex-col overflow-hidden" initial={{ opacity: 0, scale: 0.97, y: 10 }} animate={{ opacity: 1, scale: 1, y: 0 }} exit={{ opacity: 0, scale: 0.97, y: 10 }} transition={{ duration: 0.18, ease: 'easeOut' }}>
+              <motion.div role="dialog" aria-modal="true" className={`pointer-events-auto w-full ${maxW} max-h-[92vh] bg-white rounded-2xl shadow-drawer flex flex-col overflow-hidden`} initial={{ opacity: 0, scale: 0.97, y: 10 }} animate={{ opacity: 1, scale: 1, y: 0 }} exit={{ opacity: 0, scale: 0.97, y: 10 }} transition={{ duration: 0.18, ease: 'easeOut' }}>
                 {inner}
               </motion.div>
             </div>
